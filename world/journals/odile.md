@@ -2263,3 +2263,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **09:40** _(work)_ — Cleared the well and wrote the water level in the ledger.
 - **11:15** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **14:45** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **18:20** _(work)_ — Cleared the well and wrote the water level in the ledger.
+
+## Day 424
+
+- **11:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.

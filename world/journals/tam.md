@@ -1976,3 +1976,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 423
 
 - **06:05** _(ordinary)_ — Ate at home. The larder is down to 13.
+
+## Day 424
+
+- **05:00** _(rest)_ — Woke in the dark, cold right through. Lay there counting the gaps in the wall.
+- **08:10** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.

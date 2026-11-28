@@ -2068,3 +2068,9 @@ Everything the village noticed, in the order it happened.
 
 - **04:50** — Odile Fenn prayed for warmth.
 - **11:00** — The weather turned to drought.
+- **19:35** — The weather turned to clear.
+
+## Day 424
+
+- **05:20** — The weather turned to rain.
+- **05:20** — Bram Halloway prayed for warmth.

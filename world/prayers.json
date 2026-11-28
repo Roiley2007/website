@@ -9635,6 +9635,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0220",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 121816,
+      "day": 424,
+      "time": "05:20",
+      "realTime": "2026-11-28T18:54:49.219Z",
+      "desire": {
+        "kind": "warmth",
+        "id": "warmth",
+        "text": null
+      },
+      "title": "for warmth",
+      "selfTitle": "for warmth",
+      "text": "Right. Well.\n\nThe house does not hold heat any more. I wake up miserable and I do not get warm again until noon.\n\nI have asked you this 2 times before.\n\nThat is all. I have work.",
+      "status": "pending",
+      "askedBefore": 2,
+      "context": {
+        "needs": {
+          "hunger": 67,
+          "thirst": 44,
+          "energy": 86,
+          "social": 46,
+          "comfort": 34,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 12,
+          "warmth": 12,
+          "repair": 32
+        },
+        "village": {
+          "granary": 72,
+          "fieldYield": 94,
+          "wellWater": 100,
+          "firewood": 0
+        },
+        "weather": "rain",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
