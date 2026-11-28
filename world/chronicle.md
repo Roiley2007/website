@@ -2074,3 +2074,8 @@ Everything the village noticed, in the order it happened.
 
 - **05:20** — The weather turned to rain.
 - **05:20** — Bram Halloway prayed for warmth.
+- **22:00** — The weather turned to drought.
+
+## Day 425
+
+- **05:45** — Odile Fenn prayed to be lifted.

@@ -9679,6 +9679,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0221",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 122109,
+      "day": 425,
+      "time": "05:45",
+      "realTime": "2026-11-28T21:02:10.218Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "I have thought about how to ask this properly.\n\nI have gone hollowed out and I do not know how to get back on my own.\n\nYou should know this about me: The inside of the cart. Straw, and a red blanket, and being told not to look out.\n\nI have asked you this 15 times before.\n\nIf the answer is no, I would like to know that it is no.",
+      "status": "pending",
+      "askedBefore": 15,
+      "context": {
+        "needs": {
+          "hunger": 45,
+          "thirst": 35,
+          "energy": 88,
+          "social": 45,
+          "comfort": 37,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 6,
+          "repair": 28
+        },
+        "village": {
+          "granary": 91,
+          "fieldYield": 100,
+          "wellWater": 98,
+          "firewood": 0
+        },
+        "weather": "drought",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
