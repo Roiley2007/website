@@ -2168,3 +2168,9 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 427
 
 - **07:55** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 428
+
+- **05:05** _(rest)_ — A whole night, unbroken. Rare.
+- **08:00** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **19:55** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

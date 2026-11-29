@@ -2090,3 +2090,8 @@ Everything the village noticed, in the order it happened.
 
 - **00:30** — The weather turned to rain.
 - **16:40** — The weather turned to clear.
+
+## Day 428
+
+- **02:20** — The weather turned to drought.
+- **21:15** — The weather turned to clear.
