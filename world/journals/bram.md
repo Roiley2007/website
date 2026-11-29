@@ -2160,3 +2160,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **10:05** _(ordinary)_ — Ate at home. The larder is down to 18.
 - **14:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **18:20** _(work)_ — Turned the east rows. The soil is behaving.
+
+## Day 426
+
+- **05:00** _(ordinary)_ — Ate at home. The larder is down to 12.
