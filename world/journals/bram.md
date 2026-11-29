@@ -2153,3 +2153,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **07:00** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **09:20** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **21:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 425
+
+- **08:50** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **10:05** _(ordinary)_ — Ate at home. The larder is down to 18.
+- **14:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **18:20** _(work)_ — Turned the east rows. The soil is behaving.

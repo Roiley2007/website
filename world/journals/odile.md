@@ -2272,3 +2272,5 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 425
 
 - **05:45** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **06:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **15:15** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.

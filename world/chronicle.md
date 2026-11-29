@@ -2079,3 +2079,5 @@ Everything the village noticed, in the order it happened.
 ## Day 425
 
 - **05:45** — Odile Fenn prayed to be lifted.
+- **07:25** — The weather turned to clear.
+- **15:30** — The weather turned to rain.
