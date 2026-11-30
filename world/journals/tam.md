@@ -2006,3 +2006,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 429
 
 - **15:30** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 430
+
+- **05:20** _(ordinary)_ — Ate at home. The larder is down to 1.
+- **15:00** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
