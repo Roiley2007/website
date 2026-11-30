@@ -2309,3 +2309,19 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **18:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **19:00** _(rest)_ — Slept well enough. The house was warm.
 - **20:40** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 433
+
+- **04:30** _(rest)_ — Slept well enough. The house was warm.
+- **05:55** _(ordinary)_ — Ate at home. The larder is down to 7.
+
+## Day 434
+
+- **06:25** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **08:55** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 435
+
+- **08:00** _(ordinary)_ — Ate at home. The larder is down to 1.
+- **10:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **10:55** _(loneliness)_ — Waited at the square a while. Nobody came by.

@@ -2192,3 +2192,19 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **05:40** _(ordinary)_ — Ate at home. The larder is down to 0.
 - **18:05** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **18:10** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 433
+
+- **03:35** _(rest)_ — Slept well enough. The house was warm.
+- **06:00** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **09:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **18:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 434
+
+- **08:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 435
+
+- **08:30** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **10:50** _(work)_ — Turned the east rows. The soil is behaving.

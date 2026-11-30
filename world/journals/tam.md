@@ -2017,3 +2017,19 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **10:25** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
 - **13:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **19:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 433
+
+- **04:15** _(rest)_ — A whole night, unbroken. Rare.
+- **12:40** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 434
+
+- **03:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **07:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **14:45** _(work)_ — Cut and split until my arms went. Good pile.
+- **19:30** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 435
+
+- **04:10** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.

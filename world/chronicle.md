@@ -2112,3 +2112,19 @@ Everything the village noticed, in the order it happened.
 ## Day 432
 
 - **08:20** — The weather turned to clear.
+
+## Day 433
+
+- **01:10** — The weather turned to cloudy.
+- **09:00** — The weather turned to storm.
+- **17:20** — A storm took shingles off one of the houses in the night.
+
+## Day 434
+
+- **16:40** — A storm took shingles off one of the houses in the night.
+- **22:15** — The weather turned to rain.
+
+## Day 435
+
+- **04:10** — Tam Coble prayed for a bridge over the ford.
+- **09:00** — The weather turned to clear.

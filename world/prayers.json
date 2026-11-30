@@ -9723,6 +9723,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0222",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 124970,
+      "day": 435,
+      "time": "04:10",
+      "realTime": "2026-11-30T22:29:54.787Z",
+      "desire": {
+        "kind": "longing",
+        "id": "bridge",
+        "text": "a bridge over the ford, so that it never takes anybody else"
+      },
+      "title": "for a bridge over the ford",
+      "selfTitle": "for a bridge over the ford",
+      "text": "So I have an idea, and I need one thing for it.\n\nWhat I want is a bridge over the ford, so that it never takes anybody else. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 16 times before.\n\nI would fix it myself if I had the piece.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 69,
+          "thirst": 51,
+          "energy": 88,
+          "social": 65,
+          "comfort": 74,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 89,
+          "repair": 31
+        },
+        "village": {
+          "granary": 271,
+          "fieldYield": 73,
+          "wellWater": 100,
+          "firewood": 44
+        },
+        "weather": "rain",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
