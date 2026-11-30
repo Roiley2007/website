@@ -2294,3 +2294,15 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 430
 
 - **21:10** _(ordinary)_ — Ate at home. The larder is down to 19.
+
+## Day 431
+
+- **18:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:50** _(rest)_ — Slept well enough. The house was warm.
+- **19:10** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:15** _(rest)_ — Slept well enough. The house was warm.
+- **19:20** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 432
+
+- **05:30** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.

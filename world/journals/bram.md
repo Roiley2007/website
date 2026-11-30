@@ -2178,3 +2178,15 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 430
 
 - **19:20** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 431
+
+- **05:05** _(rest)_ — Slept well enough. The house was warm.
+- **08:55** _(work)_ — Turned the east rows. The soil is behaving.
+- **12:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **17:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **17:45** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 432
+
+- **05:40** _(ordinary)_ — Ate at home. The larder is down to 0.

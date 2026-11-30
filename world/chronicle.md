@@ -2103,3 +2103,12 @@ Everything the village noticed, in the order it happened.
 ## Day 430
 
 - **07:35** — The weather turned to rain.
+
+## Day 431
+
+- **07:40** — The weather turned to clear.
+- **22:55** — The weather turned to storm.
+
+## Day 432
+
+- **08:20** — The weather turned to clear.
