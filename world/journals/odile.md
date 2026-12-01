@@ -2334,3 +2334,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **15:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **16:20** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.
 - **17:35** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 438
+
+- **07:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
