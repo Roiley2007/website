@@ -2033,3 +2033,15 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 435
 
 - **04:10** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.
+- **18:00** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 436
+
+- **10:35** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.
+
+## Day 437
+
+- **05:05** _(ordinary)_ — Ate at home. The larder is down to 1.
+- **15:50** _(work)_ — Cut and split until my arms went. Good pile.
+- **17:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **17:50** _(rest)_ — Slept well enough. The house was warm.

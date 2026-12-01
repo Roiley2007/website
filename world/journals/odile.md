@@ -2325,3 +2325,12 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **08:00** _(ordinary)_ — Ate at home. The larder is down to 1.
 - **10:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **10:55** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 436
+
+- **09:40** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **10:35** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.
+- **13:50** _(ordinary)_ — Ate at home. The larder is down to 7.
+- **15:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **16:20** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.
+- **17:35** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.

@@ -2128,3 +2128,18 @@ Everything the village noticed, in the order it happened.
 
 - **04:10** — Tam Coble prayed for a bridge over the ford.
 - **09:00** — The weather turned to clear.
+- **16:15** — The weather turned to rain.
+
+## Day 436
+
+- **04:40** — Bram Halloway prayed for word from his daughter Wren.
+- **06:30** — The weather turned to cloudy.
+- **10:35** — Odile Fenn prayed to know where she came from.
+- **10:35** — Tam Coble prayed for someone to be near.
+- **16:20** — Odile Fenn prayed for books, and someone who can read them.
+
+## Day 437
+
+- **02:15** — The weather turned to rain.
+- **07:15** — Bram Halloway prayed for a plough that holds together.
+- **22:50** — The weather turned to drought.

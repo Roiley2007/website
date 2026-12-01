@@ -2208,3 +2208,18 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **08:30** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
 - **10:50** _(work)_ — Turned the east rows. The soil is behaving.
+- **19:55** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 436
+
+- **04:40** _(prayer)_ — Went to the temple and asked for word from my daughter Wren. Said it out loud, which was harder than expected.
+- **08:35** _(work)_ — Turned the east rows. The soil is behaving.
+- **15:20** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **16:10** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **19:10** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 437
+
+- **07:15** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
+- **18:30** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **21:35** _(ordinary)_ — Ate at home. The larder is down to 12.

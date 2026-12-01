@@ -9767,6 +9767,226 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0223",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 125264,
+      "day": 436,
+      "time": "04:40",
+      "realTime": "2026-12-01T11:41:55.294Z",
+      "desire": {
+        "kind": "longing",
+        "id": "wren",
+        "text": "word from my daughter Wren, whether she is alive and whether she is well"
+      },
+      "title": "for word from his daughter Wren",
+      "selfTitle": "for word from my daughter Wren",
+      "text": "Right. Well.\n\nThis is the real one, the one underneath the others: word from my daughter Wren, whether she is alive and whether she is well.\n\nI have asked you this 16 times before.\n\nNeth would have asked nicer. I am asking how I ask.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 46,
+          "thirst": 47,
+          "energy": 86,
+          "social": 71,
+          "comfort": 72,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 12,
+          "warmth": 89,
+          "repair": 34
+        },
+        "village": {
+          "granary": 274,
+          "fieldYield": 81,
+          "wellWater": 98,
+          "firewood": 44
+        },
+        "weather": "rain",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0224",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 125335,
+      "day": 436,
+      "time": "10:35",
+      "realTime": "2026-12-01T11:41:55.305Z",
+      "desire": {
+        "kind": "longing",
+        "id": "origin",
+        "text": "to know who my family were, and what the name Fenn was before it was mine"
+      },
+      "title": "to know where she came from",
+      "selfTitle": "to know where I came from",
+      "text": "I have brought this to you before, so I will be brief.\n\nWhat I want is to know who my family were, and what the name Fenn was before it was mine. I have wanted it long enough that it has stopped feeling like wanting.\n\nI keep thinking about this: The inside of the cart. Straw, and a red blanket, and being told not to look out.\n\nI have asked you this 16 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 81,
+          "thirst": 69,
+          "energy": 55,
+          "social": 52,
+          "comfort": 73,
+          "spirit": 17
+        },
+        "house": {
+          "larder": 13,
+          "warmth": 86,
+          "repair": 32
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 57,
+          "wellWater": 100,
+          "firewood": 61
+        },
+        "weather": "cloudy",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0225",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 125335,
+      "day": 436,
+      "time": "10:35",
+      "realTime": "2026-12-01T11:41:55.305Z",
+      "desire": {
+        "kind": "longing",
+        "id": "company",
+        "text": "somebody my own age, or a dog, or anything that wants to be near me"
+      },
+      "title": "for someone to be near",
+      "selfTitle": "for someone to be near",
+      "text": "So I have an idea, and I need one thing for it.\n\nWhat I want is somebody my own age, or a dog, or anything that wants to be near me. I have wanted it long enough that it has stopped feeling like wanting.\n\nYou should know this about me: The river at night. I was four. I remember being carried away from the bank, not toward it.\n\nI have asked you this 16 times before.\n\nIf you can't, that's alright, I'll figure something.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 80,
+          "thirst": 68,
+          "energy": 47,
+          "social": 64,
+          "comfort": 71,
+          "spirit": 25
+        },
+        "house": {
+          "larder": 13,
+          "warmth": 86,
+          "repair": 39
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 57,
+          "wellWater": 100,
+          "firewood": 61
+        },
+        "weather": "cloudy",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0226",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 125404,
+      "day": 436,
+      "time": "16:20",
+      "realTime": "2026-12-01T11:41:55.316Z",
+      "desire": {
+        "kind": "longing",
+        "id": "books",
+        "text": "books, or anyone at all in this village who can read what I write"
+      },
+      "title": "for books, and someone who can read them",
+      "selfTitle": "for books, and someone who can read them",
+      "text": "I have thought about how to ask this properly.\n\nI am asking for books, or anyone at all in this village who can read what I write.\n\nI have asked you this 16 times before.\n\nThat is the whole of the request.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 91,
+          "thirst": 75,
+          "energy": 24,
+          "social": 52,
+          "comfort": 68,
+          "spirit": 34
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 83,
+          "repair": 42
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 51,
+          "wellWater": 100,
+          "firewood": 68
+        },
+        "weather": "cloudy",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0227",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 125583,
+      "day": 437,
+      "time": "07:15",
+      "realTime": "2026-12-01T11:41:55.347Z",
+      "desire": {
+        "kind": "longing",
+        "id": "plough",
+        "text": "a plough that holds together for one whole season"
+      },
+      "title": "for a plough that holds together",
+      "selfTitle": "for a plough that holds together",
+      "text": "I said I would not come back here.\n\nWhat I want is a plough that holds together for one whole season. I have wanted it long enough that it has stopped feeling like wanting.\n\nYou should know this about me: The winter fever. The sound the house made afterwards, which was nothing.\n\nI have asked you this 16 times before.\n\nDo what you like with it.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 55,
+          "thirst": 32,
+          "energy": 86,
+          "social": 58,
+          "comfort": 76,
+          "spirit": 17
+        },
+        "house": {
+          "larder": 0,
+          "warmth": 89,
+          "repair": 32
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 78,
+          "wellWater": 100,
+          "firewood": 63
+        },
+        "weather": "rain",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
