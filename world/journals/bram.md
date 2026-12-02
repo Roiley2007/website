@@ -2223,3 +2223,31 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **07:15** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
 - **18:30** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **21:35** _(ordinary)_ — Ate at home. The larder is down to 12.
+
+## Day 438
+
+- **08:50** _(work)_ — Turned the east rows. The soil is behaving.
+- **11:35** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+
+## Day 439
+
+- **06:50** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **14:55** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **17:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **18:15** _(rest)_ — A whole night, unbroken. Rare.
+- **19:55** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 440
+
+- **04:05** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
+- **05:35** _(ordinary)_ — Ate at home. The larder is down to 12.
+- **17:20** _(rest)_ — A whole night, unbroken. Rare.
+- **21:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 441
+
+- **09:15** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 442
+
+- **12:05** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

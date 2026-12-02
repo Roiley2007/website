@@ -2045,3 +2045,27 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **15:50** _(work)_ — Cut and split until my arms went. Good pile.
 - **17:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **17:50** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 438
+
+- **11:25** _(work)_ — Cut and split until my arms went. Good pile.
+- **19:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:35** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 439
+
+- **04:10** _(prayer)_ — Went to the temple and asked for a proper set of iron tools. Said it out loud, which was harder than expected.
+- **18:40** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 440
+
+- **19:50** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 441
+
+- **18:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:20** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 442
+
+- **09:30** _(work)_ — Cut and split until my arms went. Good pile.

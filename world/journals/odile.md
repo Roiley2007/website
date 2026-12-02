@@ -2338,3 +2338,26 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 438
 
 - **07:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **19:30** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 439
+
+- **05:05** _(ordinary)_ — Ate at home. The larder is down to 19.
+
+## Day 440
+
+- **09:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **17:35** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **18:05** _(rest)_ — Slept well enough. The house was warm.
+- **18:10** _(rest)_ — Slept well enough. The house was warm.
+- **18:15** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 441
+
+- **04:10** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **12:25** _(work)_ — Water is a little lower than last week. Noted it.
+- **19:25** _(ordinary)_ — Ate at home. The larder is down to 7.
+
+## Day 442
+
+- **15:05** _(ordinary)_ — Ate at home. The larder is down to 19.

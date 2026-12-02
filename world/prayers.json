@@ -9987,6 +9987,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0228",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 126122,
+      "day": 439,
+      "time": "04:10",
+      "realTime": "2026-12-02T09:30:19.528Z",
+      "desire": {
+        "kind": "longing",
+        "id": "tools",
+        "text": "a proper set of tools, iron ones, that do not bend when the wood is hard"
+      },
+      "title": "for a proper set of iron tools",
+      "selfTitle": "for a proper set of iron tools",
+      "text": "Hey. Hello. Is this how it goes?\n\nI am asking for a proper set of tools, iron ones, that do not bend when the wood is hard.\n\nFor what it is worth: The water-wheel turning for the first time. It ran eight days. Best eight days.\n\nI have asked you this 16 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 70,
+          "thirst": 50,
+          "energy": 88,
+          "social": 69,
+          "comfort": 94,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 1,
+          "warmth": 89,
+          "repair": 39
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 42,
+          "wellWater": 98,
+          "firewood": 89
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0229",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 126409,
+      "day": 440,
+      "time": "04:05",
+      "realTime": "2026-12-02T09:30:19.601Z",
+      "desire": {
+        "kind": "longing",
+        "id": "rain",
+        "text": "rain on the eastern field before the seed dies in it"
+      },
+      "title": "for rain on the eastern field",
+      "selfTitle": "for rain on the eastern field",
+      "text": "I am not good at this.\n\nWhat I want is rain on the eastern field before the seed dies in it. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 16 times before.\n\nI will not ask twice.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 57,
+          "thirst": 36,
+          "energy": 86,
+          "social": 68,
+          "comfort": 91,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 18,
+          "warmth": 89,
+          "repair": 37
+        },
+        "village": {
+          "granary": 293,
+          "fieldYield": 53,
+          "wellWater": 100,
+          "firewood": 105
+        },
+        "weather": "cloudy",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

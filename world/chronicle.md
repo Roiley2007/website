@@ -2143,3 +2143,28 @@ Everything the village noticed, in the order it happened.
 - **02:15** — The weather turned to rain.
 - **07:15** — Bram Halloway prayed for a plough that holds together.
 - **22:50** — The weather turned to drought.
+
+## Day 438
+
+- **11:50** — The weather turned to clear.
+
+## Day 439
+
+- **04:10** — Tam Coble prayed for a proper set of iron tools.
+- **07:40** — The weather turned to cloudy.
+- **20:10** — The weather turned to rain.
+
+## Day 440
+
+- **03:00** — The weather turned to cloudy.
+- **04:05** — Bram Halloway prayed for rain on the eastern field.
+- **11:15** — The weather turned to drought.
+
+## Day 441
+
+- **05:45** — The weather turned to rain.
+- **17:05** — The weather turned to clear.
+
+## Day 442
+
+- **11:45** — The weather turned to rain.
