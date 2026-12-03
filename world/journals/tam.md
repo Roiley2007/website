@@ -2069,3 +2069,38 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 442
 
 - **09:30** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 443
+
+- **06:00** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **07:40** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **12:50** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **17:50** _(work)_ — Cut and split until my arms went. Good pile.
+- **20:45** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 444
+
+- **04:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **09:20** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
+- **18:10** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **19:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 445
+
+- **04:10** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **08:10** _(work)_ — Cut and split until my arms went. Good pile.
+- **11:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 446
+
+- **15:30** _(work)_ — Cut and split until my arms went. Good pile.
+- **17:30** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **19:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 447
+
+- **16:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 448
+
+- **04:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.

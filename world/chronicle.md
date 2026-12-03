@@ -2168,3 +2168,32 @@ Everything the village noticed, in the order it happened.
 ## Day 442
 
 - **11:45** — The weather turned to rain.
+
+## Day 443
+
+- **03:45** — The weather turned to cloudy.
+- **06:00** — Tam Coble prayed to be lifted.
+- **11:55** — Bram Halloway prayed to be lifted.
+- **16:40** — The weather turned to clear.
+- **22:25** — The weather turned to rain.
+
+## Day 444
+
+- **22:45** — The weather turned to clear.
+
+## Day 445
+
+- **03:45** — Odile Fenn prayed for a lantern that holds a flame.
+
+## Day 446
+
+- **08:30** — The weather turned to storm.
+- **08:45** — A storm took shingles off one of the houses in the night.
+- **10:55** — A storm took shingles off one of the houses in the night.
+- **12:50** — A storm took shingles off one of the houses in the night.
+- **14:55** — The weather turned to clear.
+
+## Day 447
+
+- **00:30** — The weather turned to cloudy.
+- **21:15** — The weather turned to rain.

@@ -2361,3 +2361,38 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 442
 
 - **15:05** _(ordinary)_ — Ate at home. The larder is down to 19.
+
+## Day 443
+
+- **10:05** _(work)_ — Water is a little lower than last week. Noted it.
+- **16:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **19:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 444
+
+- **19:45** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 445
+
+- **03:45** _(prayer)_ — Went to the temple and asked for a lantern that holds a flame. Said it out loud, which was harder than expected.
+- **09:40** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **11:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **17:00** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **17:45** _(rest)_ — A whole night, unbroken. Rare.
+- **18:00** _(rest)_ — A whole night, unbroken. Rare.
+- **18:15** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:35** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 446
+
+- **16:25** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **18:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:20** _(ordinary)_ — Ate at home. The larder is down to 7.
+
+## Day 447
+
+- **06:35** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **16:50** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **17:45** _(rest)_ — A whole night, unbroken. Rare.
+- **18:15** _(rest)_ — Slept well enough. The house was warm.
