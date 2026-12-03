@@ -2396,3 +2396,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **16:50** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
 - **17:45** _(rest)_ — A whole night, unbroken. Rare.
 - **18:15** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 448
+
+- **13:00** _(work)_ — Cleared the well and wrote the water level in the ledger.
