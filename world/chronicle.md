@@ -2205,3 +2205,9 @@ Everything the village noticed, in the order it happened.
 ## Day 452
 
 - **12:30** — The weather turned to rain.
+- **22:40** — The weather turned to storm.
+
+## Day 453
+
+- **09:10** — The weather turned to cloudy.
+- **20:50** — The weather turned to clear.
