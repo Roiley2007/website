@@ -2106,3 +2106,22 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **04:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
 - **11:40** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **14:40** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
+
+## Day 449
+
+- **07:35** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **19:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 450
+
+- **04:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **10:50** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 451
+
+- **06:45** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 452
+
+- **06:40** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **10:25** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.

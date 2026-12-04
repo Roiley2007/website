@@ -2400,3 +2400,22 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 448
 
 - **13:00** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **15:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 450
+
+- **15:50** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **19:40** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 451
+
+- **07:45** _(work)_ — Water is a little lower than last week. Noted it.
+- **08:40** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **11:45** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **16:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:05** _(rest)_ — Slept well enough. The house was warm.
+- **19:15** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 452
+
+- **08:00** _(work)_ — Cleared the well and wrote the water level in the ledger.
