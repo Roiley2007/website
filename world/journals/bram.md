@@ -2302,3 +2302,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 451
 
 - **12:20** _(ordinary)_ — Ate at home. The larder is down to 18.
+
+## Day 452
+
+- **12:25** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **12:35** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
