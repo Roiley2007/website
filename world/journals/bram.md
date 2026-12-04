@@ -2314,3 +2314,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **07:00** _(ordinary)_ — Ate at home. The larder is down to 6.
 - **12:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **20:25** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 454
+
+- **07:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **10:10** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

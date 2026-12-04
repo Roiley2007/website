@@ -10207,6 +10207,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0233",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 130540,
+      "day": 454,
+      "time": "12:20",
+      "realTime": "2026-12-04T17:55:35.957Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "I want to state this clearly, in case clarity matters.\n\nI have gone hollowed out and I do not know how to get back on my own.\n\nFor what it is worth: Old Marrow teaching me which fever-leaf is which by making me chew the wrong one first.\n\nI have asked you this 16 times before.\n\nThat is the whole of the request.",
+      "status": "pending",
+      "askedBefore": 16,
+      "context": {
+        "needs": {
+          "hunger": 76,
+          "thirst": 85,
+          "energy": 40,
+          "social": 61,
+          "comfort": 56,
+          "spirit": 18
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 84,
+          "repair": 41
+        },
+        "village": {
+          "granary": 269,
+          "fieldYield": 0,
+          "wellWater": 100,
+          "firewood": 194
+        },
+        "weather": "rain",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
