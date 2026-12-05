@@ -2321,3 +2321,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **10:10** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
 - **14:55** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
 - **16:05** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 455
+
+- **18:55** _(rest)_ — A whole night, unbroken. Rare.
+- **19:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.
