@@ -2326,3 +2326,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **18:55** _(rest)_ — A whole night, unbroken. Rare.
 - **19:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 456
+
+- **08:10** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **16:15** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
