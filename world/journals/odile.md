@@ -2455,3 +2455,6 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 459
 
 - **06:25** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **19:10** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **19:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **20:45** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.

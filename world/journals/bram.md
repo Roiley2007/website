@@ -2341,3 +2341,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **08:55** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
 - **17:45** _(rest)_ — Slept well enough. The house was warm.
 - **18:30** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 459
+
+- **14:05** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **21:15** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
