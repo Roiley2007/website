@@ -2444,3 +2444,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 457
 
 - **11:20** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **16:50** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 458
+
+- **11:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **11:50** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.

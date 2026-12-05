@@ -2145,3 +2145,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 457
 
 - **09:40** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
+
+## Day 458
+
+- **06:35** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **13:15** _(ordinary)_ — Ate at home. The larder is down to 7.
