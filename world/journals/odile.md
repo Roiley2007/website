@@ -2450,3 +2450,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **11:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **11:50** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **19:55** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 459
+
+- **06:25** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.

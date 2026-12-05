@@ -2150,3 +2150,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **06:35** _(ordinary)_ — Ate at home. The larder is down to 13.
 - **13:15** _(ordinary)_ — Ate at home. The larder is down to 7.
+
+## Day 459
+
+- **05:50** _(rest)_ — Slept well enough. The house was warm.
+- **13:05** _(work)_ — Cut and split until my arms went. Good pile.

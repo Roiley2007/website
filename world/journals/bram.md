@@ -2339,3 +2339,5 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 458
 
 - **08:55** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **17:45** _(rest)_ — Slept well enough. The house was warm.
+- **18:30** _(rest)_ — Woke before dawn, listened to the rain, went back under.
