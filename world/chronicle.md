@@ -2252,3 +2252,9 @@ Everything the village noticed, in the order it happened.
 
 - **08:35** — Tam Coble prayed for a bridge over the ford.
 - **11:15** — The weather turned to clear.
+
+## Day 465
+
+- **11:00** — Bram Halloway prayed for word from his daughter Wren.
+- **13:15** — The weather turned to cloudy.
+- **15:15** — Tam Coble prayed for someone to be near.

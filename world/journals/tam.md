@@ -2177,3 +2177,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **07:40** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
 - **08:35** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.
+- **21:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 465
+
+- **15:15** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.

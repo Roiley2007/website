@@ -2488,3 +2488,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **07:45** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
 - **16:10** _(work)_ — Cleared the well and wrote the water level in the ledger.
+
+## Day 465
+
+- **04:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **09:20** _(work)_ — Water is a little lower than last week. Noted it.

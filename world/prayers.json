@@ -10295,6 +10295,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0235",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 133692,
+      "day": 465,
+      "time": "11:00",
+      "realTime": "2026-12-06T23:19:27.946Z",
+      "desire": {
+        "kind": "longing",
+        "id": "wren",
+        "text": "word from my daughter Wren, whether she is alive and whether she is well"
+      },
+      "title": "for word from his daughter Wren",
+      "selfTitle": "for word from my daughter Wren",
+      "text": "It is Bram. The farmer. You know that.\n\nI am asking for word from my daughter Wren, whether she is alive and whether she is well.\n\nI have asked you this 17 times before.\n\nNeth would have asked nicer. I am asking how I ask.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 93,
+          "thirst": 70,
+          "energy": 63,
+          "social": 53,
+          "comfort": 44,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 12,
+          "warmth": 85,
+          "repair": 38
+        },
+        "village": {
+          "granary": 218,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 189
+        },
+        "weather": "clear",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0236",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 133743,
+      "day": 465,
+      "time": "15:15",
+      "realTime": "2026-12-06T23:19:27.958Z",
+      "desire": {
+        "kind": "longing",
+        "id": "company",
+        "text": "somebody my own age, or a dog, or anything that wants to be near me"
+      },
+      "title": "for someone to be near",
+      "selfTitle": "for someone to be near",
+      "text": "Hey. Hello. Is this how it goes?\n\nI am asking for somebody my own age, or a dog, or anything that wants to be near me.\n\nI have asked you this 17 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 93,
+          "thirst": 85,
+          "energy": 32,
+          "social": 53,
+          "comfort": 41,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 79,
+          "repair": 49
+        },
+        "village": {
+          "granary": 222,
+          "fieldYield": 0,
+          "wellWater": 100,
+          "firewood": 191
+        },
+        "weather": "cloudy",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

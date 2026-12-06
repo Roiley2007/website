@@ -2363,3 +2363,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 464
 
 - **18:50** _(ordinary)_ — Ate at home. The larder is down to 18.
+
+## Day 465
+
+- **09:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **11:00** _(prayer)_ — Went to the temple and asked for word from my daughter Wren. Said it out loud, which was harder than expected.
