@@ -2346,3 +2346,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **14:05** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
 - **21:15** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 460
+
+- **18:45** _(rest)_ — Slept well enough. The house was warm.
