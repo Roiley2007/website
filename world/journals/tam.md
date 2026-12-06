@@ -2162,3 +2162,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **06:35** _(ordinary)_ — Ate at home. The larder is down to 7.
 - **10:50** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
 - **17:00** _(ordinary)_ — Ate at home. The larder is down to 1.
+
+## Day 462
+
+- **10:10** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **22:05** _(ordinary)_ — Ate at home. The larder is down to 19.
