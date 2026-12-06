@@ -2466,3 +2466,11 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 461
 
 - **06:55** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **16:25** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **18:55** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **19:25** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 462
+
+- **07:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **08:05** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
