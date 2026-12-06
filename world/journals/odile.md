@@ -2462,3 +2462,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 460
 
 - **19:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 461
+
+- **06:55** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
