@@ -2243,3 +2243,11 @@ Everything the village noticed, in the order it happened.
 ## Day 462
 
 - **23:15** — The weather turned to cloudy.
+
+## Day 463
+
+- **17:30** — The weather turned to rain.
+
+## Day 464
+
+- **08:35** — Tam Coble prayed for a bridge over the ford.

@@ -2355,3 +2355,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 461
 
 - **07:00** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 463
+
+- **04:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
