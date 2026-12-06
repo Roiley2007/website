@@ -2487,3 +2487,4 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 464
 
 - **07:45** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **16:10** _(work)_ — Cleared the well and wrote the water level in the ledger.

@@ -2359,3 +2359,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 463
 
 - **04:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 464
+
+- **18:50** _(ordinary)_ — Ate at home. The larder is down to 18.

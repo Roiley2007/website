@@ -2251,3 +2251,4 @@ Everything the village noticed, in the order it happened.
 ## Day 464
 
 - **08:35** — Tam Coble prayed for a bridge over the ford.
+- **11:15** — The weather turned to clear.
