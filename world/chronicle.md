@@ -2258,3 +2258,4 @@ Everything the village noticed, in the order it happened.
 - **11:00** — Bram Halloway prayed for word from his daughter Wren.
 - **13:15** — The weather turned to cloudy.
 - **15:15** — Tam Coble prayed for someone to be near.
+- **16:15** — Odile Fenn prayed to know where she came from.

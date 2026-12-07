@@ -2182,3 +2182,5 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 465
 
 - **15:15** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.
+- **16:30** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **17:20** _(loneliness)_ — Waited at the square a while. Nobody came by.

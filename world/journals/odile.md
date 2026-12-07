@@ -2493,3 +2493,4 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **04:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **09:20** _(work)_ — Water is a little lower than last week. Noted it.
+- **16:15** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.

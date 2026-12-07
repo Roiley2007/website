@@ -10383,6 +10383,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0237",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 133755,
+      "day": 465,
+      "time": "16:15",
+      "realTime": "2026-12-07T01:17:10.356Z",
+      "desire": {
+        "kind": "longing",
+        "id": "origin",
+        "text": "to know who my family were, and what the name Fenn was before it was mine"
+      },
+      "title": "to know where she came from",
+      "selfTitle": "to know where I came from",
+      "text": "I have thought about how to ask this properly.\n\nI am asking for to know who my family were, and what the name Fenn was before it was mine.\n\nI have asked you this 17 times before.\n\nIf the answer is no, I would like to know that it is no.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 61,
+          "thirst": 76,
+          "energy": 21,
+          "social": 58,
+          "comfort": 36,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 13,
+          "warmth": 77,
+          "repair": 39
+        },
+        "village": {
+          "granary": 222,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 191
+        },
+        "weather": "cloudy",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
