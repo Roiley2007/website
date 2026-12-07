@@ -10427,6 +10427,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0238",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 133910,
+      "day": 466,
+      "time": "05:10",
+      "realTime": "2026-12-07T08:03:07.778Z",
+      "desire": {
+        "kind": "longing",
+        "id": "books",
+        "text": "books, or anyone at all in this village who can read what I write"
+      },
+      "title": "for books, and someone who can read them",
+      "selfTitle": "for books, and someone who can read them",
+      "text": "Odile Fenn, well-keeper. You know me.\n\nThis is the real one, the one underneath the others: books, or anyone at all in this village who can read what I write.\n\nFor what it is worth: Old Marrow teaching me which fever-leaf is which by making me chew the wrong one first.\n\nI have asked you this 17 times before.\n\nThank you. Whether or not.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 57,
+          "thirst": 47,
+          "energy": 88,
+          "social": 57,
+          "comfort": 60,
+          "spirit": 25
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 89,
+          "repair": 38
+        },
+        "village": {
+          "granary": 225,
+          "fieldYield": 8,
+          "wellWater": 100,
+          "firewood": 181
+        },
+        "weather": "cloudy",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0239",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 134020,
+      "day": 466,
+      "time": "14:20",
+      "realTime": "2026-12-07T08:03:07.819Z",
+      "desire": {
+        "kind": "longing",
+        "id": "plough",
+        "text": "a plough that holds together for one whole season"
+      },
+      "title": "for a plough that holds together",
+      "selfTitle": "for a plough that holds together",
+      "text": "I said I would not come back here.\n\nThis is the real one, the one underneath the others: a plough that holds together for one whole season.\n\nI have asked you this 17 times before.\n\nNeth would have asked nicer. I am asking how I ask.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 92,
+          "thirst": 61,
+          "energy": 40,
+          "social": 56,
+          "comfort": 31,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 0,
+          "warmth": 80,
+          "repair": 35
+        },
+        "village": {
+          "granary": 214,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 190
+        },
+        "weather": "cloudy",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

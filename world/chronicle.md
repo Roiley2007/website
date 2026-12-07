@@ -2259,3 +2259,8 @@ Everything the village noticed, in the order it happened.
 - **13:15** — The weather turned to cloudy.
 - **15:15** — Tam Coble prayed for someone to be near.
 - **16:15** — Odile Fenn prayed to know where she came from.
+
+## Day 466
+
+- **05:10** — Odile Fenn prayed for books, and someone who can read them.
+- **14:20** — Bram Halloway prayed for a plough that holds together.

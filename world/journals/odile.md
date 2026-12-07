@@ -2494,3 +2494,13 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **04:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **09:20** _(work)_ — Water is a little lower than last week. Noted it.
 - **16:15** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.
+
+## Day 466
+
+- **05:10** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.
+- **06:40** _(ordinary)_ — Ate at home. The larder is down to 1.
+- **20:40** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 467
+
+- **09:40** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
