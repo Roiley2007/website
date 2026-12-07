@@ -2276,3 +2276,7 @@ Everything the village noticed, in the order it happened.
 
 - **10:05** — Bram Halloway prayed for rain on the eastern field.
 - **12:05** — The weather turned to clear.
+
+## Day 470
+
+- **15:35** — The weather turned to storm.
