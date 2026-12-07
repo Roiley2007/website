@@ -2264,3 +2264,15 @@ Everything the village noticed, in the order it happened.
 
 - **05:10** — Odile Fenn prayed for books, and someone who can read them.
 - **14:20** — Bram Halloway prayed for a plough that holds together.
+
+## Day 468
+
+- **03:15** — The weather turned to rain.
+- **09:20** — Tam Coble prayed for a proper set of iron tools.
+- **11:15** — The weather turned to storm.
+- **18:15** — A storm took shingles off one of the houses in the night.
+
+## Day 469
+
+- **10:05** — Bram Halloway prayed for rain on the eastern field.
+- **12:05** — The weather turned to clear.

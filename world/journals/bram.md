@@ -2376,3 +2376,11 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **07:45** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **14:20** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
 - **16:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 469
+
+- **10:05** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
+
+## Day 470
+
+- **06:45** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.

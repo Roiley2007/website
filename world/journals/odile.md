@@ -2504,3 +2504,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 467
 
 - **09:40** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 469
+
+- **04:15** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **08:35** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **17:00** _(loneliness)_ — Waited at the square a while. Nobody came by.

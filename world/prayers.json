@@ -10515,6 +10515,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0240",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 134536,
+      "day": 468,
+      "time": "09:20",
+      "realTime": "2026-12-07T21:50:35.444Z",
+      "desire": {
+        "kind": "longing",
+        "id": "tools",
+        "text": "a proper set of tools, iron ones, that do not bend when the wood is hard"
+      },
+      "title": "for a proper set of iron tools",
+      "selfTitle": "for a proper set of iron tools",
+      "text": "It's Tam. Again. Sorry.\n\nI am asking for a proper set of tools, iron ones, that do not bend when the wood is hard.\n\nI have asked you this 17 times before.\n\nIf you can't, that's alright, I'll figure something.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 81,
+          "thirst": 77,
+          "energy": 68,
+          "social": 48,
+          "comfort": 43,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 86,
+          "repair": 46
+        },
+        "village": {
+          "granary": 155,
+          "fieldYield": 0,
+          "wellWater": 100,
+          "firewood": 175
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0241",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 134833,
+      "day": 469,
+      "time": "10:05",
+      "realTime": "2026-12-07T21:50:35.511Z",
+      "desire": {
+        "kind": "longing",
+        "id": "rain",
+        "text": "rain on the eastern field before the seed dies in it"
+      },
+      "title": "for rain on the eastern field",
+      "selfTitle": "for rain on the eastern field",
+      "text": "Right. Well.\n\nWhat I want is rain on the eastern field before the seed dies in it. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 17 times before.\n\nI will not ask twice.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 86,
+          "thirst": 78,
+          "energy": 68,
+          "social": 45,
+          "comfort": 33,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 18,
+          "warmth": 83,
+          "repair": 26
+        },
+        "village": {
+          "granary": 136,
+          "fieldYield": 17,
+          "wellWater": 100,
+          "firewood": 147
+        },
+        "weather": "storm",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
