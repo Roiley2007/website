@@ -2395,3 +2395,5 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 472
 
 - **08:20** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **10:20** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **11:30** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.

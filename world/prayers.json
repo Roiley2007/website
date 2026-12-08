@@ -10603,6 +10603,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0242",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 135709,
+      "day": 472,
+      "time": "11:05",
+      "realTime": "2026-12-08T08:39:18.456Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "It's Tam. Again. Sorry.\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nI have asked you this 17 times before.\n\nI would fix it myself if I had the piece.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 96,
+          "thirst": 85,
+          "energy": 65,
+          "social": 57,
+          "comfort": 35,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 13,
+          "warmth": 83,
+          "repair": 33
+        },
+        "village": {
+          "granary": 95,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 109
+        },
+        "weather": "storm",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

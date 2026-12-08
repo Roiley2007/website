@@ -2211,3 +2211,4 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 472
 
 - **05:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **11:05** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.

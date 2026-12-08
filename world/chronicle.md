@@ -2285,3 +2285,8 @@ Everything the village noticed, in the order it happened.
 
 - **03:35** — The weather turned to rain.
 - **14:05** — The weather turned to cloudy.
+
+## Day 472
+
+- **09:45** — The weather turned to storm.
+- **11:05** — Tam Coble prayed to be lifted.
