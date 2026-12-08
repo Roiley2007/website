@@ -2290,3 +2290,17 @@ Everything the village noticed, in the order it happened.
 
 - **09:45** — The weather turned to storm.
 - **11:05** — Tam Coble prayed to be lifted.
+- **23:05** — A storm took shingles off one of the houses in the night.
+
+## Day 473
+
+- **01:55** — The weather turned to clear.
+- **06:20** — Bram Halloway prayed to be lifted.
+- **12:35** — The weather turned to storm.
+- **14:25** — A storm took shingles off one of the houses in the night.
+
+## Day 474
+
+- **03:25** — The weather turned to rain.
+- **08:40** — Odile Fenn prayed for a lantern that holds a flame.
+- **21:20** — The weather turned to storm.

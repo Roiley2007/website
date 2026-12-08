@@ -2212,3 +2212,13 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **05:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **11:05** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+
+## Day 473
+
+- **08:25** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **09:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **16:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 474
+
+- **15:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.

@@ -10647,6 +10647,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0243",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 135940,
+      "day": 473,
+      "time": "06:20",
+      "realTime": "2026-12-08T20:22:43.873Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "It is Bram. The farmer. You know that.\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nYou should know this about me: Wren on the road out, not looking back. I did not call after her. I should have.\n\nI have asked you this 17 times before.\n\nThat is all. I have work.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 62,
+          "thirst": 42,
+          "energy": 86,
+          "social": 54,
+          "comfort": 57,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 0,
+          "warmth": 88,
+          "repair": 21
+        },
+        "village": {
+          "granary": 99,
+          "fieldYield": 14,
+          "wellWater": 98,
+          "firewood": 80
+        },
+        "weather": "clear",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0244",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 136256,
+      "day": 474,
+      "time": "08:40",
+      "realTime": "2026-12-08T20:22:43.941Z",
+      "desire": {
+        "kind": "longing",
+        "id": "lantern",
+        "text": "a lantern that holds a flame in wind, so the well can be tended after dark"
+      },
+      "title": "for a lantern that holds a flame",
+      "selfTitle": "for a lantern that holds a flame",
+      "text": "I have thought about how to ask this properly.\n\nThis is the real one, the one underneath the others: a lantern that holds a flame in wind, so the well can be tended after dark.\n\nThis is in my head lately: Old Marrow teaching me which fever-leaf is which by making me chew the wrong one first.\n\nI have asked you this 17 times before.\n\nThank you. Whether or not.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 68,
+          "thirst": 87,
+          "energy": 73,
+          "social": 47,
+          "comfort": 25,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 85,
+          "repair": 32
+        },
+        "village": {
+          "granary": 64,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 54
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
