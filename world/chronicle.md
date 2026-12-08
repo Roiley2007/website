@@ -2280,3 +2280,8 @@ Everything the village noticed, in the order it happened.
 ## Day 470
 
 - **15:35** — The weather turned to storm.
+
+## Day 471
+
+- **03:35** — The weather turned to rain.
+- **14:05** — The weather turned to cloudy.

@@ -2510,3 +2510,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **04:15** _(ordinary)_ — Ate at home. The larder is down to 13.
 - **08:35** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
 - **17:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 471
+
+- **05:55** _(rest)_ — Slept well enough. The house was warm.
+- **14:25** _(ordinary)_ — Ate at home. The larder is down to 1.
+- **15:40** _(loneliness)_ — Waited at the square a while. Nobody came by.

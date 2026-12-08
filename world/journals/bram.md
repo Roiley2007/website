@@ -2385,3 +2385,13 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **06:45** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
 - **17:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **19:55** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 471
+
+- **13:05** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **20:05** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 472
+
+- **08:20** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

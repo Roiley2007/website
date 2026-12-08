@@ -2203,3 +2203,11 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 470
 
 - **08:20** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 471
+
+- **08:25** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 472
+
+- **05:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.
