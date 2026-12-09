@@ -2529,3 +2529,15 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **08:40** _(prayer)_ — Went to the temple and asked for a lantern that holds a flame. Said it out loud, which was harder than expected.
 - **16:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 475
+
+- **05:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **10:05** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 476
+
+- **04:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **08:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **09:40** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **11:45** _(work)_ — Cleared the well and wrote the water level in the ledger.

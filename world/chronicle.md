@@ -2304,3 +2304,12 @@ Everything the village noticed, in the order it happened.
 - **03:25** — The weather turned to rain.
 - **08:40** — Odile Fenn prayed for a lantern that holds a flame.
 - **21:20** — The weather turned to storm.
+
+## Day 475
+
+- **10:25** — The weather turned to clear.
+- **23:00** — The weather turned to cloudy.
+
+## Day 476
+
+- **14:15** — The weather turned to clear.

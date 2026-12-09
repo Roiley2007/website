@@ -2222,3 +2222,11 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 474
 
 - **15:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 475
+
+- **09:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 476
+
+- **05:00** _(ordinary)_ — Ate at home. The larder is down to 13.
