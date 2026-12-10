@@ -2567,3 +2567,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **09:30** _(hardship)_ — Went to the store for grain. There was nothing worth carrying home.
 - **17:25** _(work)_ — Cleared the well and wrote the water level in the ledger.
+
+## Day 482
+
+- **13:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.

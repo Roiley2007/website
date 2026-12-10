@@ -2253,3 +2253,4 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 482
 
 - **05:15** _(rest)_ — Slept hungry. That is a particular kind of dream.
+- **16:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
