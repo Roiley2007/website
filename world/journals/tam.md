@@ -2245,3 +2245,11 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **06:45** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
 - **18:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 481
+
+- **11:45** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 482
+
+- **05:15** _(rest)_ — Slept hungry. That is a particular kind of dream.

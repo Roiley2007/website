@@ -2317,3 +2317,17 @@ Everything the village noticed, in the order it happened.
 ## Day 477
 
 - **08:40** — The weather turned to cloudy.
+
+## Day 480
+
+- **19:40** — The weather turned to clear.
+
+## Day 481
+
+- **07:00** — The weather turned to rain.
+
+## Day 482
+
+- **03:20** — The weather turned to storm.
+- **04:45** — A storm took shingles off one of the houses in the night.
+- **12:15** — A storm took shingles off one of the houses in the night.

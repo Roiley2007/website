@@ -2423,3 +2423,17 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 478
 
 - **10:45** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 480
+
+- **10:00** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 481
+
+- **04:35** _(rest)_ — A whole night, unbroken. Rare.
+- **09:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 482
+
+- **07:00** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **08:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.

@@ -2558,3 +2558,12 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **09:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **11:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **12:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 480
+
+- **20:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 481
+
+- **09:30** _(hardship)_ — Went to the store for grain. There was nothing worth carrying home.
+- **17:25** _(work)_ — Cleared the well and wrote the water level in the ledger.
