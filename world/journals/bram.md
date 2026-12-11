@@ -2439,3 +2439,16 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **08:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **14:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
 - **17:15** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 483
+
+- **04:30** _(rest)_ — Slept well enough. The house was warm.
+- **13:30** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 484
+
+- **15:25** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 485
+
+- **11:30** _(work)_ — A good shift in the field. Back hurts in the ordinary way.

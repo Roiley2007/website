@@ -10735,6 +10735,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0245",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 139116,
+      "day": 484,
+      "time": "07:00",
+      "realTime": "2026-12-11T01:56:19.496Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "Odile Fenn, well-keeper. You know me.\n\nI have gone hollowed out and I do not know how to get back on my own.\n\nI have asked you this 17 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 17,
+      "context": {
+        "needs": {
+          "hunger": 70,
+          "thirst": 74,
+          "energy": 81,
+          "social": 51,
+          "comfort": 35,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 14,
+          "warmth": 89,
+          "repair": 13
+        },
+        "village": {
+          "granary": 73,
+          "fieldYield": 51,
+          "wellWater": 96,
+          "firewood": 42
+        },
+        "weather": "clear",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

@@ -2571,3 +2571,20 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 482
 
 - **13:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **20:00** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 483
+
+- **09:20** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **17:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 484
+
+- **07:00** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **08:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **09:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 485
+
+- **09:30** _(work)_ — Water is a little lower than last week. Noted it.
+- **12:45** _(ordinary)_ — Ate at home. The larder is down to 20.

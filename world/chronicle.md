@@ -2332,3 +2332,13 @@ Everything the village noticed, in the order it happened.
 - **04:45** — A storm took shingles off one of the houses in the night.
 - **12:15** — A storm took shingles off one of the houses in the night.
 - **14:15** — A storm took shingles off one of the houses in the night.
+- **22:05** — The weather turned to cloudy.
+
+## Day 483
+
+- **11:45** — The weather turned to storm.
+
+## Day 484
+
+- **04:20** — The weather turned to clear.
+- **07:00** — Odile Fenn prayed to be lifted.

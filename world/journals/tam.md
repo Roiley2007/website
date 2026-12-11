@@ -2254,3 +2254,21 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **05:15** _(rest)_ — Slept hungry. That is a particular kind of dream.
 - **16:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **20:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 483
+
+- **05:10** _(rest)_ — A whole night, unbroken. Rare.
+- **06:55** _(ordinary)_ — Ate at home. The larder is down to 19.
+
+## Day 484
+
+- **12:35** _(ordinary)_ — Ate at home. The larder is down to 1.
+
+## Day 485
+
+- **07:25** _(ordinary)_ — Ate at home. The larder is down to 19.
+- **08:50** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **11:50** _(work)_ — Cut and split until my arms went. Good pile.
+- **13:00** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **18:30** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
