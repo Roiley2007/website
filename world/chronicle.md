@@ -2353,3 +2353,7 @@ Everything the village noticed, in the order it happened.
 - **03:50** — The weather turned to storm.
 - **07:40** — A storm took shingles off one of the houses in the night.
 - **22:00** — The weather turned to cloudy.
+
+## Day 489
+
+- **17:50** — The weather turned to rain.
