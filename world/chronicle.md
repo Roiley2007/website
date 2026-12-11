@@ -2342,3 +2342,14 @@ Everything the village noticed, in the order it happened.
 
 - **04:20** — The weather turned to clear.
 - **07:00** — Odile Fenn prayed to be lifted.
+
+## Day 487
+
+- **00:30** — The weather turned to storm.
+- **08:25** — The weather turned to cloudy.
+
+## Day 488
+
+- **03:50** — The weather turned to storm.
+- **07:40** — A storm took shingles off one of the houses in the night.
+- **22:00** — The weather turned to cloudy.

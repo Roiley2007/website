@@ -2456,3 +2456,15 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 486
 
 - **09:55** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **18:55** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 487
+
+- **08:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **19:30** _(ordinary)_ — Ate at home. The larder is down to 16.
+- **21:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 488
+
+- **05:05** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **17:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
