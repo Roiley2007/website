@@ -2361,3 +2361,7 @@ Everything the village noticed, in the order it happened.
 ## Day 490
 
 - **18:10** — The weather turned to cloudy.
+
+## Day 492
+
+- **21:20** — The weather turned to rain.

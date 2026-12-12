@@ -2302,3 +2302,5 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 492
 
 - **05:15** _(ordinary)_ — Ate at home. The larder is down to 19.
+- **19:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:30** _(rest)_ — A whole night, unbroken. Rare.
