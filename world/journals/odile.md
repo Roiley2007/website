@@ -2610,3 +2610,16 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **12:35** _(ordinary)_ — Ate at home. The larder is down to 8.
 - **16:10** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
 - **20:05** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 490
+
+- **04:35** _(rest)_ — Slept well enough. The house was warm.
+- **09:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **19:15** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 491
+
+- **05:55** _(prayer)_ — Sat in the temple a while without asking for anything. It was quiet and that was the point.
+- **08:25** _(work)_ — Water is a little lower than last week. Noted it.
+- **13:35** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **19:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.

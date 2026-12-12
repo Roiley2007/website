@@ -2285,3 +2285,20 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 489
 
 - **09:10** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 490
+
+- **09:10** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 491
+
+- **03:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:50** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:05** _(rest)_ — Slept well enough. The house was warm.
+- **19:25** _(rest)_ — A whole night, unbroken. Rare.
+- **19:30** _(rest)_ — A whole night, unbroken. Rare.
+- **19:40** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 492
+
+- **05:15** _(ordinary)_ — Ate at home. The larder is down to 19.
