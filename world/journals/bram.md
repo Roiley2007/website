@@ -2480,3 +2480,19 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 491
 
 - **09:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 493
+
+- **05:10** _(rest)_ — Slept well enough. The house was warm.
+- **14:00** _(work)_ — Turned the east rows. The soil is behaving.
+- **17:25** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 494
+
+- **18:05** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 495
+
+- **06:15** _(prayer)_ — Went to the temple and asked for word from my daughter Wren. Said it out loud, which was harder than expected.
+- **10:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **18:05** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

@@ -2365,3 +2365,21 @@ Everything the village noticed, in the order it happened.
 ## Day 492
 
 - **21:20** — The weather turned to rain.
+
+## Day 493
+
+- **09:40** — The weather turned to clear.
+- **14:55** — Tam Coble prayed for a bridge over the ford.
+
+## Day 494
+
+- **16:25** — The weather turned to cloudy.
+
+## Day 495
+
+- **05:30** — Odile Fenn prayed to know where she came from.
+- **06:15** — Bram Halloway prayed for word from his daughter Wren.
+- **06:20** — Tam Coble prayed for someone to be near.
+- **06:40** — The weather turned to rain.
+- **11:45** — The weather turned to clear.
+- **11:45** — Odile Fenn prayed for books, and someone who can read them.

@@ -2623,3 +2623,22 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **08:25** _(work)_ — Water is a little lower than last week. Noted it.
 - **13:35** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
 - **19:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 493
+
+- **07:40** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **18:30** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:45** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 494
+
+- **11:30** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **18:20** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 495
+
+- **05:30** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.
+- **08:40** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **10:45** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **11:45** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.
+- **16:15** _(loneliness)_ — Waited at the square a while. Nobody came by.

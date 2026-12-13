@@ -10779,6 +10779,226 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0246",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 141803,
+      "day": 493,
+      "time": "14:55",
+      "realTime": "2026-12-13T01:29:34.431Z",
+      "desire": {
+        "kind": "longing",
+        "id": "bridge",
+        "text": "a bridge over the ford, so that it never takes anybody else"
+      },
+      "title": "for a bridge over the ford",
+      "selfTitle": "for a bridge over the ford",
+      "text": "So I have an idea, and I need one thing for it.\n\nWhat I want is a bridge over the ford, so that it never takes anybody else. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 18 times before.\n\nIf you can't, that's alright, I'll figure something.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 63,
+          "thirst": 79,
+          "energy": 18,
+          "social": 72,
+          "comfort": 54,
+          "spirit": 27
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 81,
+          "repair": 45
+        },
+        "village": {
+          "granary": 292,
+          "fieldYield": 11,
+          "wellWater": 100,
+          "firewood": 116
+        },
+        "weather": "clear",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0247",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 142266,
+      "day": 495,
+      "time": "05:30",
+      "realTime": "2026-12-13T01:29:34.511Z",
+      "desire": {
+        "kind": "longing",
+        "id": "origin",
+        "text": "to know who my family were, and what the name Fenn was before it was mine"
+      },
+      "title": "to know where she came from",
+      "selfTitle": "to know where I came from",
+      "text": "I have brought this to you before, so I will be brief.\n\nI am asking for to know who my family were, and what the name Fenn was before it was mine.\n\nI have asked you this 18 times before.\n\nIf the answer is no, I would like to know that it is no.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 69,
+          "thirst": 53,
+          "energy": 88,
+          "social": 53,
+          "comfort": 75,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 2,
+          "warmth": 89,
+          "repair": 36
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 33,
+          "wellWater": 98,
+          "firewood": 129
+        },
+        "weather": "cloudy",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0248",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 142275,
+      "day": 495,
+      "time": "06:15",
+      "realTime": "2026-12-13T01:29:34.513Z",
+      "desire": {
+        "kind": "longing",
+        "id": "wren",
+        "text": "word from my daughter Wren, whether she is alive and whether she is well"
+      },
+      "title": "for word from his daughter Wren",
+      "selfTitle": "for word from my daughter Wren",
+      "text": "Right. Well.\n\nI am asking for word from my daughter Wren, whether she is alive and whether she is well.\n\nI have asked you this 18 times before.\n\nNeth would have asked nicer. I am asking how I ask.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 60,
+          "thirst": 87,
+          "energy": 85,
+          "social": 51,
+          "comfort": 69,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 16,
+          "warmth": 89,
+          "repair": 34
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 35,
+          "wellWater": 97,
+          "firewood": 129
+        },
+        "weather": "cloudy",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0249",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 142276,
+      "day": 495,
+      "time": "06:20",
+      "realTime": "2026-12-13T01:29:34.513Z",
+      "desire": {
+        "kind": "longing",
+        "id": "company",
+        "text": "somebody my own age, or a dog, or anything that wants to be near me"
+      },
+      "title": "for someone to be near",
+      "selfTitle": "for someone to be near",
+      "text": "It's Tam. Again. Sorry.\n\nI am asking for somebody my own age, or a dog, or anything that wants to be near me.\n\nI have asked you this 18 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 39,
+          "thirst": 39,
+          "energy": 88,
+          "social": 64,
+          "comfort": 71,
+          "spirit": 23
+        },
+        "house": {
+          "larder": 13,
+          "warmth": 89,
+          "repair": 45
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 35,
+          "wellWater": 97,
+          "firewood": 129
+        },
+        "weather": "cloudy",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0250",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 142341,
+      "day": 495,
+      "time": "11:45",
+      "realTime": "2026-12-13T01:29:34.523Z",
+      "desire": {
+        "kind": "longing",
+        "id": "books",
+        "text": "books, or anyone at all in this village who can read what I write"
+      },
+      "title": "for books, and someone who can read them",
+      "selfTitle": "for books, and someone who can read them",
+      "text": "Odile Fenn, well-keeper. You know me.\n\nThis is the real one, the one underneath the others: books, or anyone at all in this village who can read what I write.\n\nI have asked you this 18 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 84,
+          "thirst": 72,
+          "energy": 51,
+          "social": 61,
+          "comfort": 66,
+          "spirit": 38
+        },
+        "house": {
+          "larder": 20,
+          "warmth": 84,
+          "repair": 35
+        },
+        "village": {
+          "granary": 280,
+          "fieldYield": 50,
+          "wellWater": 100,
+          "firewood": 126
+        },
+        "weather": "clear",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
