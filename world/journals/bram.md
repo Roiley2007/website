@@ -2496,3 +2496,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **06:15** _(prayer)_ — Went to the temple and asked for word from my daughter Wren. Said it out loud, which was harder than expected.
 - **10:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **18:05** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 496
+
+- **05:10** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
+- **07:15** _(ordinary)_ — Ate at home. The larder is down to 22.

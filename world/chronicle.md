@@ -2383,3 +2383,7 @@ Everything the village noticed, in the order it happened.
 - **06:40** — The weather turned to rain.
 - **11:45** — The weather turned to clear.
 - **11:45** — Odile Fenn prayed for books, and someone who can read them.
+
+## Day 496
+
+- **05:10** — Bram Halloway prayed for a plough that holds together.

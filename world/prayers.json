@@ -10999,6 +10999,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0251",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 142550,
+      "day": 496,
+      "time": "05:10",
+      "realTime": "2026-12-13T02:50:36.059Z",
+      "desire": {
+        "kind": "longing",
+        "id": "plough",
+        "text": "a plough that holds together for one whole season"
+      },
+      "title": "for a plough that holds together",
+      "selfTitle": "for a plough that holds together",
+      "text": "I said I would not come back here.\n\nThis is the real one, the one underneath the others: a plough that holds together for one whole season.\n\nI have asked you this 18 times before.\n\nDo what you like with it.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 68,
+          "thirst": 33,
+          "energy": 86,
+          "social": 65,
+          "comfort": 71,
+          "spirit": 23
+        },
+        "house": {
+          "larder": 4,
+          "warmth": 89,
+          "repair": 42
+        },
+        "village": {
+          "granary": 276,
+          "fieldYield": 34,
+          "wellWater": 97,
+          "firewood": 141
+        },
+        "weather": "clear",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
