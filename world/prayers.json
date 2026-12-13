@@ -11043,6 +11043,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0252",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 142952,
+      "day": 497,
+      "time": "14:40",
+      "realTime": "2026-12-13T14:58:00.880Z",
+      "desire": {
+        "kind": "longing",
+        "id": "tools",
+        "text": "a proper set of tools, iron ones, that do not bend when the wood is hard"
+      },
+      "title": "for a proper set of iron tools",
+      "selfTitle": "for a proper set of iron tools",
+      "text": "Hey. Hello. Is this how it goes?\n\nWhat I want is a proper set of tools, iron ones, that do not bend when the wood is hard. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 18 times before.\n\nThanks. Genuinely.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 88,
+          "thirst": 72,
+          "energy": 36,
+          "social": 70,
+          "comfort": 69,
+          "spirit": 29
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 84,
+          "repair": 46
+        },
+        "village": {
+          "granary": 285,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 170
+        },
+        "weather": "cloudy",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0253",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 143270,
+      "day": 498,
+      "time": "17:10",
+      "realTime": "2026-12-13T14:58:00.943Z",
+      "desire": {
+        "kind": "longing",
+        "id": "rain",
+        "text": "rain on the eastern field before the seed dies in it"
+      },
+      "title": "for rain on the eastern field",
+      "selfTitle": "for rain on the eastern field",
+      "text": "Right. Well.\n\nWhat I want is rain on the eastern field before the seed dies in it. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 18 times before.\n\nDo what you like with it.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 79,
+          "thirst": 72,
+          "energy": 13,
+          "social": 61,
+          "comfort": 52,
+          "spirit": 18
+        },
+        "house": {
+          "larder": 4,
+          "warmth": 82,
+          "repair": 38
+        },
+        "village": {
+          "granary": 277,
+          "fieldYield": 3,
+          "wellWater": 99,
+          "firewood": 179
+        },
+        "weather": "clear",
+        "season": "spring"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

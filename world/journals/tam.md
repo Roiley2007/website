@@ -2326,3 +2326,18 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **09:25** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **17:50** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
 - **20:05** _(ordinary)_ — Ate at home. The larder is down to 19.
+
+## Day 496
+
+- **19:25** _(rest)_ — Slept well enough. The house was warm.
+- **19:35** _(rest)_ — Slept well enough. The house was warm.
+- **19:50** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 497
+
+- **08:10** _(work)_ — Cut and split until my arms went. Good pile.
+- **14:40** _(prayer)_ — Went to the temple and asked for a proper set of iron tools. Said it out loud, which was harder than expected.
+
+## Day 498
+
+- **08:25** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.

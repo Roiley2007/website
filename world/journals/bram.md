@@ -2501,3 +2501,17 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **05:10** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
 - **07:15** _(ordinary)_ — Ate at home. The larder is down to 22.
+- **13:15** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **18:35** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 497
+
+- **08:10** _(work)_ — Turned the east rows. The soil is behaving.
+- **18:35** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 498
+
+- **06:15** _(ordinary)_ — Ate at home. The larder is down to 4.
+- **08:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **15:55** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **17:10** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.

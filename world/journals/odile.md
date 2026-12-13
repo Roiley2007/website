@@ -2642,3 +2642,17 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **10:45** _(work)_ — Cleared the well and wrote the water level in the ledger.
 - **11:45** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.
 - **16:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 496
+
+- **18:50** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 497
+
+- **19:20** _(rest)_ — Slept well enough. The house was warm.
+- **20:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 498
+
+- **04:50** _(rest)_ — A whole night, unbroken. Rare.
+- **18:50** _(work)_ — Water is a little lower than last week. Noted it.

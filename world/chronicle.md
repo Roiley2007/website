@@ -2387,3 +2387,17 @@ Everything the village noticed, in the order it happened.
 ## Day 496
 
 - **05:10** — Bram Halloway prayed for a plough that holds together.
+- **10:35** — The weather turned to cloudy.
+- **23:15** — The weather turned to clear.
+
+## Day 497
+
+- **10:15** — The weather turned to cloudy.
+- **14:40** — Tam Coble prayed for a proper set of iron tools.
+- **16:05** — The weather turned to storm.
+
+## Day 498
+
+- **01:05** — The weather turned to cloudy.
+- **08:00** — The weather turned to clear.
+- **17:10** — Bram Halloway prayed for rain on the eastern field.
