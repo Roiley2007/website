@@ -2515,3 +2515,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **08:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **15:55** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
 - **17:10** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
+
+## Day 499
+
+- **03:30** _(rest)_ — A whole night, unbroken. Rare.
