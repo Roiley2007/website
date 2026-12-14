@@ -2401,3 +2401,13 @@ Everything the village noticed, in the order it happened.
 - **01:05** — The weather turned to cloudy.
 - **08:00** — The weather turned to clear.
 - **17:10** — Bram Halloway prayed for rain on the eastern field.
+
+## Day 500
+
+- **01:50** — The weather turned to cloudy.
+- **16:30** — The weather turned to rain.
+
+## Day 501
+
+- **10:00** — The weather turned to cloudy.
+- **16:20** — Tam Coble prayed to be lifted.

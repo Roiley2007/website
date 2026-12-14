@@ -11131,6 +11131,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0254",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 144124,
+      "day": 501,
+      "time": "16:20",
+      "realTime": "2026-12-14T05:34:45.189Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "It's Tam. Again. Sorry.\n\nI have gone hollowed out and I do not know how to get back on my own.\n\nI have asked you this 18 times before.\n\nI would fix it myself if I had the piece.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 96,
+          "thirst": 75,
+          "energy": 22,
+          "social": 64,
+          "comfort": 67,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 13,
+          "warmth": 83,
+          "repair": 34
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 3,
+          "wellWater": 100,
+          "firewood": 200
+        },
+        "weather": "cloudy",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

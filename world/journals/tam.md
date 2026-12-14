@@ -2346,3 +2346,11 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 499
 
 - **09:25** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 500
+
+- **18:25** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 501
+
+- **16:20** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
