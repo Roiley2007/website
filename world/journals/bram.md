@@ -2531,3 +2531,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **19:35** _(rest)_ — A whole night, unbroken. Rare.
 - **19:40** _(rest)_ — A whole night, unbroken. Rare.
 - **19:50** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 502
+
+- **06:20** _(prayer)_ — Went to the temple out of habit. Said nothing. Felt marginally better.

@@ -2411,3 +2411,8 @@ Everything the village noticed, in the order it happened.
 
 - **10:00** — The weather turned to cloudy.
 - **16:20** — Tam Coble prayed to be lifted.
+
+## Day 502
+
+- **02:20** — The weather turned to storm.
+- **04:50** — A storm took shingles off one of the houses in the night.

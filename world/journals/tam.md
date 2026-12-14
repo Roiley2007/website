@@ -2354,3 +2354,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 501
 
 - **16:20** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+
+## Day 502
+
+- **03:55** _(rest)_ — Slept well enough. The house was warm.
