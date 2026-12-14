@@ -11175,6 +11175,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0255",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 144350,
+      "day": 502,
+      "time": "11:10",
+      "realTime": "2026-12-14T23:19:42.927Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "I am not good at this.\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nI have asked you this 18 times before.\n\nDo what you like with it.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 83,
+          "thirst": 64,
+          "energy": 49,
+          "social": 68,
+          "comfort": 72,
+          "spirit": 37
+        },
+        "house": {
+          "larder": 4,
+          "warmth": 84,
+          "repair": 31
+        },
+        "village": {
+          "granary": 298,
+          "fieldYield": 26,
+          "wellWater": 100,
+          "firewood": 195
+        },
+        "weather": "storm",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0256",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 144675,
+      "day": 503,
+      "time": "14:15",
+      "realTime": "2026-12-14T23:19:43.000Z",
+      "desire": {
+        "kind": "longing",
+        "id": "lantern",
+        "text": "a lantern that holds a flame in wind, so the well can be tended after dark"
+      },
+      "title": "for a lantern that holds a flame",
+      "selfTitle": "for a lantern that holds a flame",
+      "text": "I want to state this clearly, in case clarity matters.\n\nThis is the real one, the one underneath the others: a lantern that holds a flame in wind, so the well can be tended after dark.\n\nFor what it is worth: Ledger, page one: \"Things I do not know.\" It is the longest page.\n\nI have asked you this 18 times before.\n\nThank you. Whether or not.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 78,
+          "thirst": 87,
+          "energy": 35,
+          "social": 62,
+          "comfort": 73,
+          "spirit": 17
+        },
+        "house": {
+          "larder": 2,
+          "warmth": 83,
+          "repair": 40
+        },
+        "village": {
+          "granary": 295,
+          "fieldYield": 61,
+          "wellWater": 100,
+          "firewood": 176
+        },
+        "weather": "storm",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

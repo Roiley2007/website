@@ -2669,3 +2669,23 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 501
 
 - **04:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 502
+
+- **09:50** _(work)_ — Water is a little lower than last week. Noted it.
+- **15:00** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 503
+
+- **06:05** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **11:20** _(work)_ — Water is a little lower than last week. Noted it.
+- **14:15** _(prayer)_ — Went to the temple and asked for a lantern that holds a flame. Said it out loud, which was harder than expected.
+
+## Day 504
+
+- **06:10** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **11:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **12:25** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **15:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **17:35** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **18:15** _(rest)_ — A whole night, unbroken. Rare.

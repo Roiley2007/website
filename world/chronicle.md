@@ -2416,3 +2416,20 @@ Everything the village noticed, in the order it happened.
 
 - **02:20** — The weather turned to storm.
 - **04:50** — A storm took shingles off one of the houses in the night.
+- **11:10** — Bram Halloway prayed to be lifted.
+- **13:25** — The weather turned to rain.
+
+## Day 503
+
+- **01:50** — The weather turned to storm.
+- **09:50** — A storm took shingles off one of the houses in the night.
+- **14:15** — Odile Fenn prayed for a lantern that holds a flame.
+
+## Day 504
+
+- **09:15** — The weather turned to clear.
+- **20:40** — The weather turned to storm.
+
+## Day 505
+
+- **02:00** — The weather turned to rain.

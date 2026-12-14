@@ -2358,3 +2358,19 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 502
 
 - **03:55** _(rest)_ — Slept well enough. The house was warm.
+- **15:35** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 503
+
+- **08:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **13:30** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **14:55** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 504
+
+- **07:00** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **20:00** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 505
+
+- **06:20** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.

@@ -2535,3 +2535,20 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 502
 
 - **06:20** _(prayer)_ — Went to the temple out of habit. Said nothing. Felt marginally better.
+- **11:10** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+
+## Day 503
+
+- **05:05** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:15** _(rest)_ — Slept well enough. The house was warm.
+- **19:20** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 504
+
+- **05:10** _(rest)_ — Slept well enough. The house was warm.
+- **06:35** _(ordinary)_ — Ate at home. The larder is down to 4.
+- **06:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 505
+
+- **05:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
