@@ -2702,3 +2702,13 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **18:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **18:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **19:15** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 507
+
+- **08:20** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 508
+
+- **03:10** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:45** _(rest)_ — A whole night, unbroken. Rare.
+- **19:55** _(rest)_ — A whole night, unbroken. Rare.

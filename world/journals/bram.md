@@ -2556,3 +2556,17 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 506
 
 - **14:15** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 507
+
+- **11:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **17:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **19:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:25** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 508
+
+- **08:55** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **19:35** _(rest)_ — Slept well enough. The house was warm.
+- **19:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:55** _(rest)_ — Slept well enough. The house was warm.

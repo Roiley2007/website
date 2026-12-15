@@ -2438,3 +2438,11 @@ Everything the village noticed, in the order it happened.
 ## Day 506
 
 - **10:25** — The weather turned to clear.
+
+## Day 507
+
+- **08:05** — The weather turned to drought.
+
+## Day 508
+
+- **22:35** — The weather turned to clear.
