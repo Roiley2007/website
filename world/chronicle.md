@@ -2433,3 +2433,8 @@ Everything the village noticed, in the order it happened.
 ## Day 505
 
 - **02:00** — The weather turned to rain.
+- **16:50** — The weather turned to cloudy.
+
+## Day 506
+
+- **10:25** — The weather turned to clear.

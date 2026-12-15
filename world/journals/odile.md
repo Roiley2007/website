@@ -2689,3 +2689,16 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **15:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **17:35** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
 - **18:15** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 505
+
+- **17:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **20:30** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 506
+
+- **17:45** _(work)_ — Water is a little lower than last week. Noted it.
+- **18:25** _(rest)_ — A whole night, unbroken. Rare.
+- **18:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:15** _(rest)_ — Woke before dawn, listened to the rain, went back under.
