@@ -2600,3 +2600,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **12:30** _(work)_ — Turned the east rows. The soil is behaving.
 - **16:00** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **18:40** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 515
+
+- **06:15** _(ordinary)_ — Ate at home. The larder is down to 4.
