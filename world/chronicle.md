@@ -2452,3 +2452,12 @@ Everything the village noticed, in the order it happened.
 - **04:00** — The weather turned to storm.
 - **05:30** — A storm took shingles off one of the houses in the night.
 - **09:00** — A storm took shingles off one of the houses in the night.
+
+## Day 511
+
+- **00:25** — The weather turned to clear.
+- **20:55** — The weather turned to storm.
+
+## Day 512
+
+- **07:45** — A storm took shingles off one of the houses in the night.
