@@ -2463,3 +2463,13 @@ Everything the village noticed, in the order it happened.
 - **07:45** — A storm took shingles off one of the houses in the night.
 - **10:55** — The weather turned to clear.
 - **23:20** — The weather turned to storm.
+
+## Day 513
+
+- **08:35** — The weather turned to rain.
+- **12:25** — Odile Fenn prayed to be lifted.
+- **15:15** — The weather turned to storm.
+
+## Day 514
+
+- **04:15** — The weather turned to clear.

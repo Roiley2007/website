@@ -2587,3 +2587,16 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 512
 
 - **17:15** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 513
+
+- **16:25** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **17:50** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **19:00** _(rest)_ — Slept well enough. The house was warm.
+- **19:05** _(rest)_ — Slept well enough. The house was warm.
+- **19:30** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 514
+
+- **12:30** _(work)_ — Turned the east rows. The soil is behaving.
+- **16:00** _(work)_ — A good shift in the field. Back hurts in the ordinary way.

@@ -11263,6 +11263,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0257",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 147533,
+      "day": 513,
+      "time": "12:25",
+      "realTime": "2026-12-16T18:51:33.068Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "Odile Fenn, well-keeper. You know me.\n\nI have gone despairing and I do not know how to get back on my own.\n\nI remembered this on the way here: Ledger, page one: \"Things I do not know.\" It is the longest page.\n\nI have asked you this 18 times before.\n\nThank you. Whether or not.",
+      "status": "pending",
+      "askedBefore": 18,
+      "context": {
+        "needs": {
+          "hunger": 69,
+          "thirst": 85,
+          "energy": 31,
+          "social": 55,
+          "comfort": 85,
+          "spirit": 33
+        },
+        "house": {
+          "larder": 8,
+          "warmth": 83,
+          "repair": 37
+        },
+        "village": {
+          "granary": 298,
+          "fieldYield": 41,
+          "wellWater": 100,
+          "firewood": 197
+        },
+        "weather": "rain",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
