@@ -2609,3 +2609,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 516
 
 - **04:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **06:00** _(ordinary)_ — Ate at home. The larder is down to 22.
+- **09:45** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **14:30** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 517
+
+- **03:15** _(rest)_ — A whole night, unbroken. Rare.

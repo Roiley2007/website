@@ -2754,3 +2754,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 515
 
 - **19:40** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 516
+
+- **06:45** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **16:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
