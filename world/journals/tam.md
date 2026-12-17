@@ -2421,3 +2421,4 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 518
 
 - **03:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **17:25** _(rest)_ — Slept well enough. The house was warm.

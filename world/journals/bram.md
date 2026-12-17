@@ -2625,3 +2625,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **07:05** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **08:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **18:30** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:35** _(rest)_ — Slept well enough. The house was warm.
+- **18:55** _(rest)_ — A whole night, unbroken. Rare.
+- **19:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
