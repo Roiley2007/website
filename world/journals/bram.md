@@ -2605,3 +2605,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 515
 
 - **06:15** _(ordinary)_ — Ate at home. The larder is down to 4.
+
+## Day 516
+
+- **04:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.
