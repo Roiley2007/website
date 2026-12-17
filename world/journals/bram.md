@@ -2618,3 +2618,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **03:15** _(rest)_ — A whole night, unbroken. Rare.
 - **14:40** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
 - **18:20** _(rest)_ — Slept well enough. The house was warm.
+- **19:00** _(rest)_ — Slept well enough. The house was warm.
+- **19:05** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 518
+
+- **07:05** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **08:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.

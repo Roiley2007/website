@@ -2482,3 +2482,9 @@ Everything the village noticed, in the order it happened.
 ## Day 517
 
 - **07:30** — The weather turned to rain.
+- **19:45** — The weather turned to clear.
+
+## Day 518
+
+- **02:25** — The weather turned to cloudy.
+- **09:25** — The weather turned to clear.
