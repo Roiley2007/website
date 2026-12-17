@@ -2410,3 +2410,9 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **08:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **12:55** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
 - **16:40** _(ordinary)_ — Ate at home. The larder is down to 7.
+
+## Day 515
+
+- **08:35** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **19:05** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
+- **20:55** _(loneliness)_ — Waited at the square a while. Nobody came by.
