@@ -2629,3 +2629,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **18:35** _(rest)_ — Slept well enough. The house was warm.
 - **18:55** _(rest)_ — A whole night, unbroken. Rare.
 - **19:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 519
+
+- **12:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
