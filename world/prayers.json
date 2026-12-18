@@ -11527,6 +11527,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0263",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 150968,
+      "day": 525,
+      "time": "10:40",
+      "realTime": "2026-12-18T22:45:16.284Z",
+      "desire": {
+        "kind": "longing",
+        "id": "plough",
+        "text": "a plough that holds together for one whole season"
+      },
+      "title": "for a plough that holds together",
+      "selfTitle": "for a plough that holds together",
+      "text": "It is Bram. The farmer. You know that.\n\nWhat I want is a plough that holds together for one whole season. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 19 times before.\n\nNeth would have asked nicer. I am asking how I ask.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 74,
+          "thirst": 77,
+          "energy": 60,
+          "social": 70,
+          "comfort": 50,
+          "spirit": 25
+        },
+        "house": {
+          "larder": 22,
+          "warmth": 85,
+          "repair": 38
+        },
+        "village": {
+          "granary": 298,
+          "fieldYield": 16,
+          "wellWater": 100,
+          "firewood": 197
+        },
+        "weather": "rain",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
