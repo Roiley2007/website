@@ -11307,6 +11307,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0258",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 150315,
+      "day": 523,
+      "time": "04:15",
+      "realTime": "2026-12-18T13:49:48.029Z",
+      "desire": {
+        "kind": "longing",
+        "id": "bridge",
+        "text": "a bridge over the ford, so that it never takes anybody else"
+      },
+      "title": "for a bridge over the ford",
+      "selfTitle": "for a bridge over the ford",
+      "text": "So I have an idea, and I need one thing for it.\n\nI am asking for a bridge over the ford, so that it never takes anybody else.\n\nFor what it is worth: Eating at a different house every night for six years. Everyone was kind. Nobody was mine.\n\nI have asked you this 19 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 50,
+          "thirst": 48,
+          "energy": 88,
+          "social": 72,
+          "comfort": 80,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 89,
+          "repair": 35
+        },
+        "village": {
+          "granary": 253,
+          "fieldYield": 29,
+          "wellWater": 99,
+          "firewood": 180
+        },
+        "weather": "rain",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

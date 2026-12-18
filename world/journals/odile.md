@@ -2779,3 +2779,11 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 522
 
 - **05:00** _(rest)_ — A whole night, unbroken. Rare.
+- **13:05** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **19:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 523
+
+- **02:50** _(rest)_ — A whole night, unbroken. Rare.
+- **05:20** _(prayer)_ — Sat in the temple a while without asking for anything. It was quiet and that was the point.
+- **09:00** _(loneliness)_ — Waited at the square a while. Nobody came by.

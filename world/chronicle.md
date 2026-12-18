@@ -2503,3 +2503,11 @@ Everything the village noticed, in the order it happened.
 
 - **03:30** — A storm took shingles off one of the houses in the night.
 - **16:40** — The weather turned to cloudy.
+
+## Day 522
+
+- **12:00** — The weather turned to rain.
+
+## Day 523
+
+- **04:15** — Tam Coble prayed for a bridge over the ford.

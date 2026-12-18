@@ -2640,3 +2640,13 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **19:20** _(ordinary)_ — Ate at home. The larder is down to 22.
 - **19:40** _(rest)_ — A whole night, unbroken. Rare.
 - **19:50** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 522
+
+- **18:25** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 523
+
+- **03:30** _(rest)_ — A whole night, unbroken. Rare.
+- **09:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **10:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
