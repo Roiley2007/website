@@ -2498,3 +2498,8 @@ Everything the village noticed, in the order it happened.
 ## Day 520
 
 - **13:25** — The weather turned to storm.
+
+## Day 521
+
+- **03:30** — A storm took shingles off one of the houses in the night.
+- **16:40** — The weather turned to cloudy.
