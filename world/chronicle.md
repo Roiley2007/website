@@ -2494,3 +2494,7 @@ Everything the village noticed, in the order it happened.
 
 - **12:10** — The weather turned to clear.
 - **18:55** — The weather turned to drought.
+
+## Day 520
+
+- **13:25** — The weather turned to storm.

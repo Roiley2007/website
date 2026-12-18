@@ -2633,3 +2633,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 519
 
 - **12:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 520
+
+- **18:25** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **19:20** _(ordinary)_ — Ate at home. The larder is down to 22.
+- **19:40** _(rest)_ — A whole night, unbroken. Rare.
+- **19:50** _(rest)_ — Slept well enough. The house was warm.

@@ -2765,3 +2765,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **05:25** _(rest)_ — A whole night, unbroken. Rare.
 - **08:25** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **10:30** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 520
+
+- **19:55** _(rest)_ — A whole night, unbroken. Rare.
