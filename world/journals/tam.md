@@ -2442,3 +2442,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **04:15** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.
 - **14:00** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **18:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 524
+
+- **11:35** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.

@@ -2650,3 +2650,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **03:30** _(rest)_ — A whole night, unbroken. Rare.
 - **09:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
 - **10:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **19:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **21:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 524
+
+- **08:00** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **11:35** _(prayer)_ — Went to the temple and asked for word from my daughter Wren. Said it out loud, which was harder than expected.

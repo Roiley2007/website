@@ -11351,6 +11351,138 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0259",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 150680,
+      "day": 524,
+      "time": "10:40",
+      "realTime": "2026-12-18T18:49:52.771Z",
+      "desire": {
+        "kind": "longing",
+        "id": "origin",
+        "text": "to know who my family were, and what the name Fenn was before it was mine"
+      },
+      "title": "to know where she came from",
+      "selfTitle": "to know where I came from",
+      "text": "I have thought about how to ask this properly.\n\nI am asking for to know who my family were, and what the name Fenn was before it was mine.\n\nI have asked you this 19 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 73,
+          "thirst": 61,
+          "energy": 55,
+          "social": 79,
+          "comfort": 55,
+          "spirit": 25
+        },
+        "house": {
+          "larder": 2,
+          "warmth": 84,
+          "repair": 35
+        },
+        "village": {
+          "granary": 285,
+          "fieldYield": 30,
+          "wellWater": 100,
+          "firewood": 189
+        },
+        "weather": "rain",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0260",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 150691,
+      "day": 524,
+      "time": "11:35",
+      "realTime": "2026-12-18T18:49:52.773Z",
+      "desire": {
+        "kind": "longing",
+        "id": "wren",
+        "text": "word from my daughter Wren, whether she is alive and whether she is well"
+      },
+      "title": "for word from his daughter Wren",
+      "selfTitle": "for word from my daughter Wren",
+      "text": "It is Bram. The farmer. You know that.\n\nI am asking for word from my daughter Wren, whether she is alive and whether she is well.\n\nI have asked you this 19 times before.\n\nThat is all. I have work.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 88,
+          "thirst": 66,
+          "energy": 56,
+          "social": 73,
+          "comfort": 56,
+          "spirit": 20
+        },
+        "house": {
+          "larder": 4,
+          "warmth": 84,
+          "repair": 40
+        },
+        "village": {
+          "granary": 285,
+          "fieldYield": 32,
+          "wellWater": 98,
+          "firewood": 189
+        },
+        "weather": "clear",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0261",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 150691,
+      "day": 524,
+      "time": "11:35",
+      "realTime": "2026-12-18T18:49:52.773Z",
+      "desire": {
+        "kind": "longing",
+        "id": "company",
+        "text": "somebody my own age, or a dog, or anything that wants to be near me"
+      },
+      "title": "for someone to be near",
+      "selfTitle": "for someone to be near",
+      "text": "It's Tam. Again. Sorry.\n\nThis is the real one, the one underneath the others: somebody my own age, or a dog, or anything that wants to be near me.\n\nThis is in my head lately: The river at night. I was four. I remember being carried away from the bank, not toward it.\n\nI have asked you this 19 times before.\n\nI would fix it myself if I had the piece.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 96,
+          "thirst": 67,
+          "energy": 59,
+          "social": 69,
+          "comfort": 59,
+          "spirit": 20
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 85,
+          "repair": 39
+        },
+        "village": {
+          "granary": 285,
+          "fieldYield": 32,
+          "wellWater": 98,
+          "firewood": 189
+        },
+        "weather": "clear",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

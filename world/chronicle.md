@@ -2511,3 +2511,10 @@ Everything the village noticed, in the order it happened.
 ## Day 523
 
 - **04:15** — Tam Coble prayed for a bridge over the ford.
+
+## Day 524
+
+- **10:40** — Odile Fenn prayed to know where she came from.
+- **10:50** — The weather turned to clear.
+- **11:35** — Bram Halloway prayed for word from his daughter Wren.
+- **11:35** — Tam Coble prayed for someone to be near.
