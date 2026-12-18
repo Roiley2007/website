@@ -2793,3 +2793,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 524
 
 - **10:40** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.
+- **19:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 525
+
+- **02:45** _(rest)_ — Slept well enough. The house was warm.
+- **03:50** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.

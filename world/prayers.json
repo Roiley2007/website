@@ -11483,6 +11483,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0262",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 150886,
+      "day": 525,
+      "time": "03:50",
+      "realTime": "2026-12-18T22:30:05.945Z",
+      "desire": {
+        "kind": "longing",
+        "id": "books",
+        "text": "books, or anyone at all in this village who can read what I write"
+      },
+      "title": "for books, and someone who can read them",
+      "selfTitle": "for books, and someone who can read them",
+      "text": "I have brought this to you before, so I will be brief.\n\nThis is the real one, the one underneath the others: books, or anyone at all in this village who can read what I write.\n\nIt sits with me: Ledger, page one: \"Things I do not know.\" It is the longest page.\n\nI have asked you this 19 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 45,
+          "thirst": 47,
+          "energy": 88,
+          "social": 55,
+          "comfort": 69,
+          "spirit": 33
+        },
+        "house": {
+          "larder": 20,
+          "warmth": 89,
+          "repair": 34
+        },
+        "village": {
+          "granary": 276,
+          "fieldYield": 18,
+          "wellWater": 100,
+          "firewood": 190
+        },
+        "weather": "clear",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

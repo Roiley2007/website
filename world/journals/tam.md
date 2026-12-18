@@ -2447,3 +2447,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 524
 
 - **11:35** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.
+
+## Day 525
+
+- **05:10** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **07:50** _(ordinary)_ — Ate at home. The larder is down to 7.

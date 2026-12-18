@@ -2518,3 +2518,8 @@ Everything the village noticed, in the order it happened.
 - **10:50** — The weather turned to clear.
 - **11:35** — Bram Halloway prayed for word from his daughter Wren.
 - **11:35** — Tam Coble prayed for someone to be near.
+
+## Day 525
+
+- **03:50** — Odile Fenn prayed for books, and someone who can read them.
+- **04:00** — The weather turned to rain.
