@@ -2452,3 +2452,4 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **05:10** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **07:50** _(ordinary)_ — Ate at home. The larder is down to 7.
+- **15:05** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
