@@ -2533,3 +2533,12 @@ Everything the village noticed, in the order it happened.
 - **10:35** — The weather turned to rain.
 - **15:45** — The weather turned to storm.
 - **19:05** — Tam Coble prayed for a proper set of iron tools.
+
+## Day 527
+
+- **08:40** — The weather turned to rain.
+- **22:25** — The weather turned to cloudy.
+
+## Day 528
+
+- **05:30** — Bram Halloway prayed for rain on the eastern field.

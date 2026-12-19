@@ -2458,3 +2458,9 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **15:05** _(ordinary)_ — Ate at home. The larder is down to 13.
 - **19:05** _(prayer)_ — Went to the temple and asked for a proper set of iron tools. Said it out loud, which was harder than expected.
+
+## Day 527
+
+- **08:55** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **09:45** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **17:05** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.

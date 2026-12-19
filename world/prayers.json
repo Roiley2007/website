@@ -11615,6 +11615,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0265",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 151770,
+      "day": 528,
+      "time": "05:30",
+      "realTime": "2026-12-19T13:06:04.970Z",
+      "desire": {
+        "kind": "longing",
+        "id": "rain",
+        "text": "rain on the eastern field before the seed dies in it"
+      },
+      "title": "for rain on the eastern field",
+      "selfTitle": "for rain on the eastern field",
+      "text": "I am not good at this.\n\nWhat I want is rain on the eastern field before the seed dies in it. I have wanted it long enough that it has stopped feeling like wanting.\n\nI have asked you this 19 times before.\n\nI will not ask twice.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 64,
+          "thirst": 86,
+          "energy": 85,
+          "social": 67,
+          "comfort": 62,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 16,
+          "warmth": 89,
+          "repair": 41
+        },
+        "village": {
+          "granary": 252,
+          "fieldYield": 27,
+          "wellWater": 95,
+          "firewood": 134
+        },
+        "weather": "cloudy",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

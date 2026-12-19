@@ -2804,3 +2804,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **14:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **15:35** _(ordinary)_ — Ate at home. The larder is down to 14.
+
+## Day 527
+
+- **09:10** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **15:55** _(work)_ — Cleared the well and wrote the water level in the ledger.
