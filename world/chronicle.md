@@ -2530,3 +2530,6 @@ Everything the village noticed, in the order it happened.
 ## Day 526
 
 - **02:25** — The weather turned to cloudy.
+- **10:35** — The weather turned to rain.
+- **15:45** — The weather turned to storm.
+- **19:05** — Tam Coble prayed for a proper set of iron tools.

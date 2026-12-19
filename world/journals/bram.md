@@ -2663,3 +2663,9 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **05:30** _(ordinary)_ — Ate at home. The larder is down to 22.
 - **10:40** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
+
+## Day 526
+
+- **11:25** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **15:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **19:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.

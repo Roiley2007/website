@@ -2799,3 +2799,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **02:45** _(rest)_ — Slept well enough. The house was warm.
 - **03:50** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.
+
+## Day 526
+
+- **14:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **15:35** _(ordinary)_ — Ate at home. The larder is down to 14.
