@@ -2679,3 +2679,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **05:30** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
 - **15:30** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 529
+
+- **09:25** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

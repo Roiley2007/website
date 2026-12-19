@@ -2542,3 +2542,7 @@ Everything the village noticed, in the order it happened.
 ## Day 528
 
 - **05:30** — Bram Halloway prayed for rain on the eastern field.
+
+## Day 529
+
+- **11:50** — The weather turned to rain.
