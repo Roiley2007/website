@@ -2468,3 +2468,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 528
 
 - **10:55** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **17:00** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
+- **18:45** _(rest)_ — A whole night, unbroken. Rare.
+- **18:55** _(rest)_ — Slept well enough. The house was warm.
+- **19:00** _(rest)_ — A whole night, unbroken. Rare.
