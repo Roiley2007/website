@@ -2480,3 +2480,9 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 530
 
 - **09:30** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 531
+
+- **05:45** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **08:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **16:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.

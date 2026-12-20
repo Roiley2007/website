@@ -2552,3 +2552,8 @@ Everything the village noticed, in the order it happened.
 
 - **02:10** — The weather turned to rain.
 - **14:25** — The weather turned to storm.
+
+## Day 531
+
+- **05:45** — Tam Coble prayed to be lifted.
+- **18:00** — Bram Halloway prayed to be lifted.

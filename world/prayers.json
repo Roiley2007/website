@@ -11659,6 +11659,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0266",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 152637,
+      "day": 531,
+      "time": "05:45",
+      "realTime": "2026-12-20T06:15:42.377Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "It's Tam. Again. Sorry.\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nI have asked you this 19 times before.\n\nThanks. Genuinely.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 49,
+          "thirst": 33,
+          "energy": 88,
+          "social": 61,
+          "comfort": 54,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 89,
+          "repair": 29
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 25,
+          "wellWater": 100,
+          "firewood": 174
+        },
+        "weather": "storm",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0267",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 152784,
+      "day": 531,
+      "time": "18:00",
+      "realTime": "2026-12-20T06:15:42.429Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "It is Bram. The farmer. You know that.\n\nI have gone hollowed out and I do not know how to get back on my own.\n\nI have asked you this 19 times before.\n\nI will not ask twice.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 71,
+          "thirst": 75,
+          "energy": 24,
+          "social": 71,
+          "comfort": 35,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 4,
+          "warmth": 77,
+          "repair": 25
+        },
+        "village": {
+          "granary": 274,
+          "fieldYield": 30,
+          "wellWater": 100,
+          "firewood": 168
+        },
+        "weather": "storm",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

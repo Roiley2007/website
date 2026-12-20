@@ -2824,3 +2824,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **17:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **17:40** _(rest)_ — A whole night, unbroken. Rare.
 - **17:45** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 531
+
+- **12:50** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **16:30** _(work)_ — Cleared the well and wrote the water level in the ledger.

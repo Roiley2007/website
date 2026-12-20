@@ -2689,3 +2689,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **05:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **21:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 531
+
+- **09:35** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **18:00** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
