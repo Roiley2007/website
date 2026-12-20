@@ -2694,3 +2694,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **09:35** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
 - **18:00** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+
+## Day 532
+
+- **04:25** _(rest)_ — Slept well enough. The house was warm.

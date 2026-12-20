@@ -2486,3 +2486,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **05:45** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
 - **08:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **16:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 532
+
+- **04:10** _(rest)_ — A whole night, unbroken. Rare.
+- **04:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
