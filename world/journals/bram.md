@@ -2699,3 +2699,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **04:25** _(rest)_ — Slept well enough. The house was warm.
 - **20:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 533
+
+- **11:40** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **12:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.

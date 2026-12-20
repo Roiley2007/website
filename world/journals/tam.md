@@ -2492,3 +2492,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **04:10** _(rest)_ — A whole night, unbroken. Rare.
 - **04:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
 - **22:20** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 533
+
+- **12:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **14:30** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
