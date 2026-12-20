@@ -11747,6 +11747,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0268",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 153196,
+      "day": 533,
+      "time": "04:20",
+      "realTime": "2026-12-20T13:16:19.427Z",
+      "desire": {
+        "kind": "longing",
+        "id": "lantern",
+        "text": "a lantern that holds a flame in wind, so the well can be tended after dark"
+      },
+      "title": "for a lantern that holds a flame",
+      "selfTitle": "for a lantern that holds a flame",
+      "text": "I have thought about how to ask this properly.\n\nThis is the real one, the one underneath the others: a lantern that holds a flame in wind, so the well can be tended after dark.\n\nI have asked you this 19 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 54,
+          "thirst": 43,
+          "energy": 88,
+          "social": 59,
+          "comfort": 67,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 2,
+          "warmth": 89,
+          "repair": 28
+        },
+        "village": {
+          "granary": 293,
+          "fieldYield": 56,
+          "wellWater": 100,
+          "firewood": 150
+        },
+        "weather": "storm",
+        "season": "autumn"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

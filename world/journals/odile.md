@@ -2829,3 +2829,14 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **12:50** _(work)_ — Cleared the well and wrote the water level in the ledger.
 - **16:30** _(work)_ — Cleared the well and wrote the water level in the ledger.
+
+## Day 532
+
+- **12:40** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **14:40** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **19:25** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 533
+
+- **04:20** _(prayer)_ — Went to the temple and asked for a lantern that holds a flame. Said it out loud, which was harder than expected.
+- **08:40** _(loneliness)_ — Waited at the square a while. Nobody came by.

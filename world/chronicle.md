@@ -2561,3 +2561,9 @@ Everything the village noticed, in the order it happened.
 ## Day 532
 
 - **01:05** — The weather turned to clear.
+- **17:10** — The weather turned to storm.
+
+## Day 533
+
+- **00:55** — A storm took shingles off one of the houses in the night.
+- **04:20** — Odile Fenn prayed for a lantern that holds a flame.

@@ -2698,3 +2698,4 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 532
 
 - **04:25** _(rest)_ — Slept well enough. The house was warm.
+- **20:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
