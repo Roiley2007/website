@@ -2516,3 +2516,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 537
 
 - **09:50** _(work)_ — Cut and split until my arms went. Good pile.
+- **19:00** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 538
+
+- **15:20** _(work)_ — Cut and split until my arms went. Good pile.

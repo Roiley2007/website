@@ -2858,3 +2858,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 537
 
 - **04:35** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 538
+
+- **05:15** _(ordinary)_ — Ate at home. The larder is down to 20.
+- **10:35** _(work)_ — Cleared the well and wrote the water level in the ledger.
