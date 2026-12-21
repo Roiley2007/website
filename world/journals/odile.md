@@ -2850,3 +2850,11 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 535
 
 - **11:25** _(work)_ — Water is a little lower than last week. Noted it.
+
+## Day 536
+
+- **20:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 537
+
+- **04:35** _(rest)_ — Slept well enough. The house was warm.

@@ -2576,3 +2576,7 @@ Everything the village noticed, in the order it happened.
 ## Day 535
 
 - **18:50** — The weather turned to cloudy.
+
+## Day 536
+
+- **14:00** — The weather turned to rain.
