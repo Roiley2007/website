@@ -2521,3 +2521,12 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 538
 
 - **15:20** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 539
+
+- **15:50** _(work)_ — Cut and split until my arms went. Good pile.
+- **18:45** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 540
+
+- **06:25** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
