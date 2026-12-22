@@ -2539,3 +2539,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 542
 
 - **06:25** _(ordinary)_ — Ate at home. The larder is down to 1.
+
+## Day 543
+
+- **09:00** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.

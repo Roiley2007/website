@@ -2742,3 +2742,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 542
 
 - **07:15** _(ordinary)_ — Ate at home. The larder is down to 22.
+
+## Day 543
+
+- **15:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **16:25** _(ordinary)_ — Ate at home. The larder is down to 10.

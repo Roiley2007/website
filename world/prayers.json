@@ -11791,6 +11791,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0269",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 156098,
+      "day": 543,
+      "time": "06:10",
+      "realTime": "2026-12-22T16:43:22.760Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "I want to state this clearly, in case clarity matters.\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nI have asked you this 19 times before.\n\nThat is the whole of the request.",
+      "status": "pending",
+      "askedBefore": 19,
+      "context": {
+        "needs": {
+          "hunger": 66,
+          "thirst": 44,
+          "energy": 88,
+          "social": 45,
+          "comfort": 55,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 2,
+          "warmth": 89,
+          "repair": 43
+        },
+        "village": {
+          "granary": 251,
+          "fieldYield": 8,
+          "wellWater": 100,
+          "firewood": 180
+        },
+        "weather": "clear",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
