@@ -2747,3 +2747,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **15:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
 - **16:25** _(ordinary)_ — Ate at home. The larder is down to 10.
+
+## Day 544
+
+- **07:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.

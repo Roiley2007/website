@@ -2613,3 +2613,5 @@ Everything the village noticed, in the order it happened.
 ## Day 544
 
 - **02:55** — A storm took shingles off one of the houses in the night.
+- **05:30** — A storm took shingles off one of the houses in the night.
+- **12:05** — The weather turned to clear.
