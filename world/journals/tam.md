@@ -2534,3 +2534,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 541
 
 - **06:30** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **14:05** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 542
+
+- **06:25** _(ordinary)_ — Ate at home. The larder is down to 1.
