@@ -2751,3 +2751,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 544
 
 - **07:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 545
+
+- **04:50** _(rest)_ — Woke before dawn, listened to the rain, went back under.
