@@ -2756,3 +2756,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **04:50** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **13:25** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 546
+
+- **17:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
