@@ -2553,3 +2553,9 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **08:00** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
 - **17:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 548
+
+- **12:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **15:05** _(ordinary)_ — Ate at home. The larder is down to 13.
+- **18:45** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
