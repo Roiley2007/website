@@ -2629,3 +2629,5 @@ Everything the village noticed, in the order it happened.
 ## Day 547
 
 - **07:30** — The weather turned to storm.
+- **19:35** — A storm took shingles off one of the houses in the night.
+- **20:10** — The weather turned to cloudy.
