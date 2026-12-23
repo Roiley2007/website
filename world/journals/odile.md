@@ -2898,3 +2898,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 546
 
 - **04:50** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 547
+
+- **07:25** _(ordinary)_ — Ate at home. The larder is down to 14.
+- **12:05** _(work)_ — Water is a little lower than last week. Noted it.
+- **15:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
