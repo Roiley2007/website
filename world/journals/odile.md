@@ -2936,3 +2936,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **16:25** _(work)_ — Water is a little lower than last week. Noted it.
 - **17:25** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.
+
+## Day 554
+
+- **10:35** _(prayer)_ — Went to the temple and asked for books, and someone who can read them. Said it out loud, which was harder than expected.

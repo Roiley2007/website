@@ -12011,6 +12011,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0274",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 159319,
+      "day": 554,
+      "time": "10:35",
+      "realTime": "2026-12-24T18:42:35.365Z",
+      "desire": {
+        "kind": "longing",
+        "id": "books",
+        "text": "books, or anyone at all in this village who can read what I write"
+      },
+      "title": "for books, and someone who can read them",
+      "selfTitle": "for books, and someone who can read them",
+      "text": "I have brought this to you before, so I will be brief.\n\nI am asking for books, or anyone at all in this village who can read what I write.\n\nI have asked you this 20 times before.\n\nIf the answer is no, I would like to know that it is no.",
+      "status": "pending",
+      "askedBefore": 20,
+      "context": {
+        "needs": {
+          "hunger": 87,
+          "thirst": 77,
+          "energy": 62,
+          "social": 40,
+          "comfort": 32,
+          "spirit": 21
+        },
+        "house": {
+          "larder": 20,
+          "warmth": 83,
+          "repair": 34
+        },
+        "village": {
+          "granary": 66,
+          "fieldYield": 0,
+          "wellWater": 100,
+          "firewood": 63
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
