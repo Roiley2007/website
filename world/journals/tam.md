@@ -2572,3 +2572,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **08:55** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.
 - **17:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 554
+
+- **05:20** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.
+- **07:00** _(ordinary)_ — Ate at home. The larder is down to 13.

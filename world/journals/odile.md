@@ -2931,3 +2931,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **06:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
 - **14:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **18:55** _(ordinary)_ — Ate at home. The larder is down to 14.
+
+## Day 553
+
+- **16:25** _(work)_ — Water is a little lower than last week. Noted it.
+- **17:25** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.

@@ -11879,6 +11879,138 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0271",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 159113,
+      "day": 553,
+      "time": "17:25",
+      "realTime": "2026-12-24T17:38:58.680Z",
+      "desire": {
+        "kind": "longing",
+        "id": "wren",
+        "text": "word from my daughter Wren, whether she is alive and whether she is well"
+      },
+      "title": "for word from his daughter Wren",
+      "selfTitle": "for word from my daughter Wren",
+      "text": "I am not good at this.\n\nWhat I want is word from my daughter Wren, whether she is alive and whether she is well. I have wanted it long enough that it has stopped feeling like wanting.\n\nFor what it is worth: Wren on the road out, not looking back. I did not call after her. I should have.\n\nI have asked you this 20 times before.\n\nDo what you like with it.",
+      "status": "pending",
+      "askedBefore": 20,
+      "context": {
+        "needs": {
+          "hunger": 93,
+          "thirst": 78,
+          "energy": 19,
+          "social": 59,
+          "comfort": 23,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 16,
+          "warmth": 77,
+          "repair": 40
+        },
+        "village": {
+          "granary": 68,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 76
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0272",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 159113,
+      "day": 553,
+      "time": "17:25",
+      "realTime": "2026-12-24T17:38:58.680Z",
+      "desire": {
+        "kind": "longing",
+        "id": "origin",
+        "text": "to know who my family were, and what the name Fenn was before it was mine"
+      },
+      "title": "to know where she came from",
+      "selfTitle": "to know where I came from",
+      "text": "I have thought about how to ask this properly.\n\nThis is the real one, the one underneath the others: to know who my family were, and what the name Fenn was before it was mine.\n\nIt sits with me: Ledger, page one: \"Things I do not know.\" It is the longest page.\n\nI have asked you this 20 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 20,
+      "context": {
+        "needs": {
+          "hunger": 60,
+          "thirst": 72,
+          "energy": 19,
+          "social": 59,
+          "comfort": 30,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 8,
+          "warmth": 76,
+          "repair": 35
+        },
+        "village": {
+          "granary": 68,
+          "fieldYield": 1,
+          "wellWater": 100,
+          "firewood": 76
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0273",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 159256,
+      "day": 554,
+      "time": "05:20",
+      "realTime": "2026-12-24T17:38:58.705Z",
+      "desire": {
+        "kind": "longing",
+        "id": "company",
+        "text": "somebody my own age, or a dog, or anything that wants to be near me"
+      },
+      "title": "for someone to be near",
+      "selfTitle": "for someone to be near",
+      "text": "I am going to just say it.\n\nThis is the real one, the one underneath the others: somebody my own age, or a dog, or anything that wants to be near me.\n\nThis is in my head lately: The water-wheel turning for the first time. It ran eight days. Best eight days.\n\nI have asked you this 20 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 20,
+      "context": {
+        "needs": {
+          "hunger": 58,
+          "thirst": 45,
+          "energy": 88,
+          "social": 48,
+          "comfort": 54,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 88,
+          "repair": 42
+        },
+        "village": {
+          "granary": 68,
+          "fieldYield": 16,
+          "wellWater": 99,
+          "firewood": 56
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

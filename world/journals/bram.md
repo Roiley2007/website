@@ -2781,3 +2781,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 552
 
 - **18:25** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 553
+
+- **17:25** _(prayer)_ — Went to the temple and asked for word from my daughter Wren. Said it out loud, which was harder than expected.
