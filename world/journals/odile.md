@@ -2921,3 +2921,13 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **06:25** _(ordinary)_ — Ate at home. The larder is down to 2.
 - **08:50** _(work)_ — Water is a little lower than last week. Noted it.
 - **12:15** _(ordinary)_ — Ate at home. The larder is down to 20.
+
+## Day 551
+
+- **10:30** _(ordinary)_ — Ate at home. The larder is down to 8.
+
+## Day 552
+
+- **06:50** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **14:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **18:55** _(ordinary)_ — Ate at home. The larder is down to 14.

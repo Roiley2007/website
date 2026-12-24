@@ -2567,3 +2567,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 551
 
 - **06:05** _(ordinary)_ — Ate at home. The larder is down to 7.
+
+## Day 552
+
+- **08:55** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.
+- **17:20** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.

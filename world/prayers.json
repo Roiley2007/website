@@ -11835,6 +11835,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0270",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 158723,
+      "day": 552,
+      "time": "08:55",
+      "realTime": "2026-12-24T10:58:07.899Z",
+      "desire": {
+        "kind": "longing",
+        "id": "bridge",
+        "text": "a bridge over the ford, so that it never takes anybody else"
+      },
+      "title": "for a bridge over the ford",
+      "selfTitle": "for a bridge over the ford",
+      "text": "It's Tam. Again. Sorry.\n\nThis is the real one, the one underneath the others: a bridge over the ford, so that it never takes anybody else.\n\nI have asked you this 20 times before.\n\nI would fix it myself if I had the piece.",
+      "status": "pending",
+      "askedBefore": 20,
+      "context": {
+        "needs": {
+          "hunger": 65,
+          "thirst": 65,
+          "energy": 62,
+          "social": 42,
+          "comfort": 35,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 84,
+          "repair": 43
+        },
+        "village": {
+          "granary": 74,
+          "fieldYield": 12,
+          "wellWater": 100,
+          "firewood": 63
+        },
+        "weather": "cloudy",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

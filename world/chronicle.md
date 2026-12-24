@@ -2644,3 +2644,10 @@ Everything the village noticed, in the order it happened.
 ## Day 551
 
 - **02:20** — The weather turned to storm.
+- **10:35** — The weather turned to rain.
+- **18:50** — The weather turned to cloudy.
+
+## Day 552
+
+- **08:55** — Tam Coble prayed for a bridge over the ford.
+- **13:20** — The weather turned to rain.

@@ -2776,3 +2776,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 551
 
 - **05:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **12:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 552
+
+- **18:25** _(loneliness)_ — Waited at the square a while. Nobody came by.
