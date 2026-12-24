@@ -2772,3 +2772,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 550
 
 - **09:05** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 551
+
+- **05:00** _(rest)_ — Woke before dawn, listened to the rain, went back under.

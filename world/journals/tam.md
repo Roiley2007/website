@@ -2563,3 +2563,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 549
 
 - **19:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 551
+
+- **06:05** _(ordinary)_ — Ate at home. The larder is down to 7.
