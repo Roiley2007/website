@@ -2579,3 +2579,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **07:00** _(ordinary)_ — Ate at home. The larder is down to 13.
 - **13:00** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
 - **19:55** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 555
+
+- **09:40** _(work)_ — The axe head is loose again. Wedged it with a shim. It will hold or it will not.
