@@ -2664,3 +2664,8 @@ Everything the village noticed, in the order it happened.
 - **05:20** — Tam Coble prayed for someone to be near.
 - **10:35** — Odile Fenn prayed for books, and someone who can read them.
 - **15:45** — Bram Halloway prayed for a plough that holds together.
+
+## Day 556
+
+- **05:35** — Tam Coble prayed for a proper set of iron tools.
+- **12:25** — The weather turned to clear.

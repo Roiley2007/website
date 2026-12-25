@@ -12099,6 +12099,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0276",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 159835,
+      "day": 556,
+      "time": "05:35",
+      "realTime": "2026-12-25T05:56:25.245Z",
+      "desire": {
+        "kind": "longing",
+        "id": "tools",
+        "text": "a proper set of tools, iron ones, that do not bend when the wood is hard"
+      },
+      "title": "for a proper set of iron tools",
+      "selfTitle": "for a proper set of iron tools",
+      "text": "So I have an idea, and I need one thing for it.\n\nI am asking for a proper set of tools, iron ones, that do not bend when the wood is hard.\n\nI have asked you this 20 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 20,
+      "context": {
+        "needs": {
+          "hunger": 54,
+          "thirst": 52,
+          "energy": 88,
+          "social": 56,
+          "comfort": 33,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 89,
+          "repair": 47
+        },
+        "village": {
+          "granary": 33,
+          "fieldYield": 13,
+          "wellWater": 100,
+          "firewood": 55
+        },
+        "weather": "rain",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
