@@ -2675,3 +2675,4 @@ Everything the village noticed, in the order it happened.
 - **02:05** — The weather turned to storm.
 - **12:00** — Bram Halloway prayed for rain on the eastern field.
 - **14:15** — The weather turned to cloudy.
+- **20:40** — The weather turned to clear.
