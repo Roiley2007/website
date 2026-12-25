@@ -2954,3 +2954,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 557
 
 - **08:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 558
+
+- **11:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **12:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **13:50** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.

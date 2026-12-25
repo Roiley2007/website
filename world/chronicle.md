@@ -2676,3 +2676,8 @@ Everything the village noticed, in the order it happened.
 - **12:00** — Bram Halloway prayed for rain on the eastern field.
 - **14:15** — The weather turned to cloudy.
 - **20:40** — The weather turned to clear.
+
+## Day 558
+
+- **17:25** — The weather turned to storm.
+- **17:25** — A storm took shingles off one of the houses in the night.
