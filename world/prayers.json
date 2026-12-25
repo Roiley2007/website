@@ -12187,6 +12187,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0278",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 160717,
+      "day": 559,
+      "time": "07:05",
+      "realTime": "2026-12-25T19:48:54.019Z",
+      "desire": {
+        "kind": "rest",
+        "id": "rest",
+        "text": null
+      },
+      "title": "for rest",
+      "selfTitle": "for rest",
+      "text": "Right. Well.\n\nI am asking for rest. A bed that is not this bed. A night that is not this night.\n\nI have asked you this 5 times before.\n\nNeth would have asked nicer. I am asking how I ask.",
+      "status": "pending",
+      "askedBefore": 5,
+      "context": {
+        "needs": {
+          "hunger": 44,
+          "thirst": 49,
+          "energy": 86,
+          "social": 34,
+          "comfort": 24,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 16,
+          "warmth": 88,
+          "repair": 4
+        },
+        "village": {
+          "granary": 24,
+          "fieldYield": 13,
+          "wellWater": 100,
+          "firewood": 49
+        },
+        "weather": "storm",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0279",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 160726,
+      "day": 559,
+      "time": "07:50",
+      "realTime": "2026-12-25T19:48:54.024Z",
+      "desire": {
+        "kind": "rest",
+        "id": "rest",
+        "text": null
+      },
+      "title": "for rest",
+      "selfTitle": "for rest",
+      "text": "So I have an idea, and I need one thing for it.\n\nI cannot sleep properly and I have not for 320 days. I am tiring and it is making me stupid and slow.\n\nThis is in my head lately: The river at night. I was four. I remember being carried away from the bank, not toward it.\n\nI have asked you this 3 times before.\n\nIf you can't, that's alright, I'll figure something.",
+      "status": "pending",
+      "askedBefore": 3,
+      "context": {
+        "needs": {
+          "hunger": 48,
+          "thirst": 86,
+          "energy": 80,
+          "social": 36,
+          "comfort": 19,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 87,
+          "repair": 15
+        },
+        "village": {
+          "granary": 24,
+          "fieldYield": 14,
+          "wellWater": 98,
+          "firewood": 49
+        },
+        "weather": "storm",
+        "season": "winter"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

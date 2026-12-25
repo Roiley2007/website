@@ -2681,3 +2681,10 @@ Everything the village noticed, in the order it happened.
 
 - **17:25** — The weather turned to storm.
 - **17:25** — A storm took shingles off one of the houses in the night.
+
+## Day 559
+
+- **07:05** — Bram Halloway prayed for rest.
+- **07:50** — Tam Coble prayed for rest.
+- **09:25** — A storm took shingles off one of the houses in the night.
+- **14:50** — The weather turned to cloudy.

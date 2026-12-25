@@ -2799,3 +2799,11 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **05:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **10:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
 - **12:00** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
+
+## Day 559
+
+- **07:05** _(prayer)_ — Went to the temple and asked for rest. Said it out loud, which was harder than expected.
+- **08:35** _(ordinary)_ — Ate at home. The larder is down to 10.
+- **09:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **11:10** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **17:00** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.

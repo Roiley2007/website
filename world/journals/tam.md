@@ -2597,3 +2597,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 558
 
 - **07:45** _(ordinary)_ — Ate at home. The larder is down to 13.
+
+## Day 559
+
+- **07:50** _(prayer)_ — Went to the temple and asked for rest. Said it out loud, which was harder than expected.
