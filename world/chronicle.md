@@ -2688,3 +2688,8 @@ Everything the village noticed, in the order it happened.
 - **07:50** — Tam Coble prayed for rest.
 - **09:25** — A storm took shingles off one of the houses in the night.
 - **14:50** — The weather turned to cloudy.
+
+## Day 560
+
+- **06:15** — The weather turned to clear.
+- **10:45** — Tam Coble prayed to be lifted.

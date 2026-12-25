@@ -2602,3 +2602,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **07:50** _(prayer)_ — Went to the temple and asked for rest. Said it out loud, which was harder than expected.
 - **21:00** _(ordinary)_ — Ate at home. The larder is down to 19.
+
+## Day 560
+
+- **10:45** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
