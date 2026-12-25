@@ -2789,3 +2789,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 554
 
 - **15:45** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
+
+## Day 555
+
+- **19:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.

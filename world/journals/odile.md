@@ -2945,3 +2945,4 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 555
 
 - **06:20** _(ordinary)_ — Ate at home. The larder is down to 8.
+- **13:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
