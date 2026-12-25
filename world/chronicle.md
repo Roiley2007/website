@@ -2669,3 +2669,9 @@ Everything the village noticed, in the order it happened.
 
 - **05:35** — Tam Coble prayed for a proper set of iron tools.
 - **12:25** — The weather turned to clear.
+
+## Day 557
+
+- **02:05** — The weather turned to storm.
+- **12:00** — Bram Halloway prayed for rain on the eastern field.
+- **14:15** — The weather turned to cloudy.

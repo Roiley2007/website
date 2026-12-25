@@ -2793,3 +2793,9 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 555
 
 - **19:50** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 557
+
+- **05:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **10:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **12:00** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
