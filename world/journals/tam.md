@@ -2611,3 +2611,11 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 561
 
 - **09:35** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 562
+
+- **20:40** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 563
+
+- **06:00** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
