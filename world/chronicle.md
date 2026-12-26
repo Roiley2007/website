@@ -2693,3 +2693,9 @@ Everything the village noticed, in the order it happened.
 
 - **06:15** — The weather turned to clear.
 - **10:45** — Tam Coble prayed to be lifted.
+
+## Day 561
+
+- **02:20** — The weather turned to rain.
+- **07:15** — Bram Halloway prayed to be lifted.
+- **07:25** — The weather turned to clear.

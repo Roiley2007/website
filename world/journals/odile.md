@@ -2964,3 +2964,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 560
 
 - **05:30** _(rest)_ — Slept hungry. That is a particular kind of dream.
+
+## Day 561
+
+- **13:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
