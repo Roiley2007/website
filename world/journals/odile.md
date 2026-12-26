@@ -2973,3 +2973,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **09:50** _(prayer)_ — Went to the temple and asked for a lantern that holds a flame. Said it out loud, which was harder than expected.
 - **18:05** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 563
+
+- **11:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
