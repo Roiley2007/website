@@ -2606,3 +2606,4 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 560
 
 - **10:45** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **16:25** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.

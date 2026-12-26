@@ -2813,3 +2813,4 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 560
 
 - **06:00** _(rest)_ — Slept well enough. The house was warm.
+- **14:55** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
