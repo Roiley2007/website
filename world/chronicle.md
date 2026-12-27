@@ -2721,3 +2721,13 @@ Everything the village noticed, in the order it happened.
 - **08:30** — The weather turned to rain.
 - **18:25** — The weather turned to storm.
 - **21:05** — A storm took shingles off one of the houses in the night.
+
+## Day 566
+
+- **04:10** — A storm took shingles off one of the houses in the night.
+- **20:30** — The weather turned to rain.
+
+## Day 567
+
+- **02:25** — The weather turned to clear.
+- **08:40** — The weather turned to rain.
