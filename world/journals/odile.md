@@ -3007,3 +3007,11 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 568
 
 - **14:40** _(work)_ — Water is a little lower than last week. Noted it.
+
+## Day 569
+
+- **06:10** _(ordinary)_ — Ate at home. The larder is down to 12.
+- **13:45** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+- **14:30** _(ordinary)_ — Ate at home. The larder is down to 6.
+- **16:55** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **17:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
