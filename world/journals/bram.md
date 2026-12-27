@@ -2842,3 +2842,9 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **06:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **12:40** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+
+## Day 568
+
+- **05:20** _(ordinary)_ — Ate at home. The larder is down to 16.
+- **07:45** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **19:45** _(rest)_ — Slept well enough. The house was warm.

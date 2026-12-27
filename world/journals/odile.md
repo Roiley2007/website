@@ -2999,3 +2999,11 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **08:55** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **13:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **18:40** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 567
+
+- **13:10** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 568
+
+- **14:40** _(work)_ — Water is a little lower than last week. Noted it.
