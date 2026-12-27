@@ -2832,3 +2832,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 564
 
 - **14:50** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 565
+
+- **14:25** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **17:40** _(rest)_ — A whole night, unbroken. Rare.

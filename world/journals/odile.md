@@ -2984,3 +2984,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **12:25** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **18:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **19:20** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 565
+
+- **08:20** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+- **14:45** _(ordinary)_ — Ate at home. The larder is down to 18.
+- **17:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
