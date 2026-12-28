@@ -2760,3 +2760,9 @@ Everything the village noticed, in the order it happened.
 - **04:45** — The weather turned to storm.
 - **16:00** — A storm took shingles off one of the houses in the night.
 - **17:10** — A storm took shingles off one of the houses in the night.
+
+## Day 574
+
+- **00:05** — A storm took shingles off one of the houses in the night.
+- **00:15** — The weather turned to clear.
+- **07:55** — The weather turned to cloudy.

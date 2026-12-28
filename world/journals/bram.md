@@ -2874,3 +2874,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **09:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **11:20** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **15:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 574
+
+- **05:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
