@@ -2739,3 +2739,11 @@ Everything the village noticed, in the order it happened.
 ## Day 569
 
 - **17:35** — The weather turned to rain.
+
+## Day 570
+
+- **19:05** — The weather turned to clear.
+
+## Day 571
+
+- **10:15** — The weather turned to storm.

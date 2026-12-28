@@ -3020,3 +3020,14 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **07:05** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
 - **18:10** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **18:55** _(rest)_ — A whole night, unbroken. Rare.
+- **19:50** _(rest)_ — Slept well enough. The house was warm.
+- **19:55** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 571
+
+- **06:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **10:30** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **13:40** _(ordinary)_ — Ate at home. The larder is down to 0.
+- **17:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **18:15** _(rest)_ — Slept well enough. The house was warm.

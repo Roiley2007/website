@@ -2857,3 +2857,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **07:25** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
 - **07:55** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **19:20** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 571
+
+- **05:25** _(prayer)_ — Went to the temple out of habit. Said nothing. Felt marginally better.
+- **08:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **09:35** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
