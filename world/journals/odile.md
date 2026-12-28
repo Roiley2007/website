@@ -3015,3 +3015,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **14:30** _(ordinary)_ — Ate at home. The larder is down to 6.
 - **16:55** _(work)_ — Cleared the well and wrote the water level in the ledger.
 - **17:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 570
+
+- **07:05** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
