@@ -3031,3 +3031,18 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **13:40** _(ordinary)_ — Ate at home. The larder is down to 0.
 - **17:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **18:15** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 572
+
+- **10:25** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **11:30** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **17:25** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **19:10** _(rest)_ — Slept well enough. The house was warm.
+- **19:30** _(rest)_ — Slept well enough. The house was warm.
+- **19:35** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 573
+
+- **07:05** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **09:10** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **11:30** _(work)_ — Cleared the well and wrote the water level in the ledger.

@@ -2864,3 +2864,13 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **05:25** _(prayer)_ — Went to the temple out of habit. Said nothing. Felt marginally better.
 - **08:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
 - **09:35** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 572
+
+- **11:20** _(work)_ — Turned the east rows. The soil is behaving.
+
+## Day 573
+
+- **09:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **11:20** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **15:50** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
