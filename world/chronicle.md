@@ -2770,3 +2770,9 @@ Everything the village noticed, in the order it happened.
 ## Day 575
 
 - **11:50** — The weather turned to rain.
+
+## Day 576
+
+- **05:00** — The weather turned to clear.
+- **14:50** — The weather turned to cloudy.
+- **22:25** — The weather turned to rain.

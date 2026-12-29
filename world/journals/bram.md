@@ -2883,3 +2883,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **13:45** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
 - **15:45** _(work)_ — Turned the east rows. The soil is behaving.
+
+## Day 576
+
+- **17:20** _(rest)_ — Slept well enough. The house was warm.
