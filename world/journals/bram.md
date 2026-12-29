@@ -2878,3 +2878,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 574
 
 - **05:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 575
+
+- **13:45** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **15:45** _(work)_ — Turned the east rows. The soil is behaving.

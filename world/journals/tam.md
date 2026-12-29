@@ -2661,3 +2661,8 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **07:45** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **09:10** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 575
+
+- **12:10** _(work)_ — Cut and split until my arms went. Good pile.
+- **16:10** _(work)_ — Cut and split until my arms went. Good pile.

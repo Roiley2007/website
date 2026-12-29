@@ -2766,3 +2766,7 @@ Everything the village noticed, in the order it happened.
 - **00:05** — A storm took shingles off one of the houses in the night.
 - **00:15** — The weather turned to clear.
 - **07:55** — The weather turned to cloudy.
+
+## Day 575
+
+- **11:50** — The weather turned to rain.
