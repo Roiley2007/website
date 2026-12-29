@@ -3056,3 +3056,4 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 575
 
 - **05:05** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:50** _(rest)_ — Slept well enough. The house was warm.
