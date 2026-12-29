@@ -3082,3 +3082,5 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 579
 
 - **04:55** _(ordinary)_ — Ate at home. The larder is down to 6.
+- **14:25** _(ordinary)_ — Ate at home. The larder is down to 0.
+- **18:45** _(rest)_ — A whole night, unbroken. Rare.
