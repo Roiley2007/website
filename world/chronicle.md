@@ -2784,3 +2784,8 @@ Everything the village noticed, in the order it happened.
 ## Day 578
 
 - **05:45** — The weather turned to rain.
+- **23:30** — The weather turned to clear.
+
+## Day 579
+
+- **09:15** — The weather turned to storm.

@@ -2894,3 +2894,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **09:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
 - **17:05** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **19:10** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 579
+
+- **08:35** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.

@@ -3078,3 +3078,7 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **05:00** _(rest)_ — A whole night, unbroken. Rare.
 - **12:40** _(ordinary)_ — Ate at home. The larder is down to 18.
 - **17:20** _(work)_ — Water is a little lower than last week. Noted it.
+
+## Day 579
+
+- **04:55** _(ordinary)_ — Ate at home. The larder is down to 6.
