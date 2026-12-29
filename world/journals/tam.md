@@ -2671,3 +2671,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **10:35** _(work)_ — Cut and split until my arms went. Good pile.
 - **14:10** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 577
+
+- **05:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.

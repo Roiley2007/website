@@ -3065,3 +3065,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **06:15** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **08:20** _(work)_ — Water is a little lower than last week. Noted it.
 - **11:30** _(company)_ — Talked with Tam for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 577
+
+- **14:05** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **17:15** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **19:20** _(work)_ — Water is a little lower than last week. Noted it.

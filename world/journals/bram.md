@@ -2887,3 +2887,10 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 576
 
 - **17:20** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 577
+
+- **05:25** _(ordinary)_ — Ate at home. The larder is down to 10.
+- **09:10** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **17:05** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **19:10** _(rest)_ — Slept well enough. The house was warm.
