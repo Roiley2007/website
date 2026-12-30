@@ -2932,3 +2932,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **04:05** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.
 - **18:15** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 585
+
+- **05:45** _(rest)_ — Slept well enough. The house was warm.
