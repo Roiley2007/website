@@ -2904,3 +2904,4 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **05:55** _(ordinary)_ — Ate at home. The larder is down to 4.
 - **12:00** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **15:35** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
+- **17:35** _(work)_ — A good shift in the field. Back hurts in the ordinary way.
