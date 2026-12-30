@@ -2914,3 +2914,8 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **18:20** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **18:30** _(rest)_ — A whole night, unbroken. Rare.
 - **18:55** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 582
+
+- **10:10** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **14:45** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
