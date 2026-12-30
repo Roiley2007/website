@@ -12627,6 +12627,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0288",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 167881,
+      "day": 584,
+      "time": "04:05",
+      "realTime": "2026-12-30T17:36:51.311Z",
+      "desire": {
+        "kind": "longing",
+        "id": "plough",
+        "text": "a plough that holds together for one whole season"
+      },
+      "title": "for a plough that holds together",
+      "selfTitle": "for a plough that holds together",
+      "text": "I am not good at this.\n\nThis is the real one, the one underneath the others: a plough that holds together for one whole season.\n\nI have asked you this 21 times before.\n\nI will not ask twice.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 54,
+          "thirst": 51,
+          "energy": 86,
+          "social": 61,
+          "comfort": 87,
+          "spirit": 25
+        },
+        "house": {
+          "larder": 16,
+          "warmth": 90,
+          "repair": 45
+        },
+        "village": {
+          "granary": 276,
+          "fieldYield": 35,
+          "wellWater": 100,
+          "firewood": 160
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0289",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 167888,
+      "day": 584,
+      "time": "04:40",
+      "realTime": "2026-12-30T17:36:51.324Z",
+      "desire": {
+        "kind": "longing",
+        "id": "books",
+        "text": "books, or anyone at all in this village who can read what I write"
+      },
+      "title": "for books, and someone who can read them",
+      "selfTitle": "for books, and someone who can read them",
+      "text": "I want to state this clearly, in case clarity matters.\n\nI am asking for books, or anyone at all in this village who can read what I write.\n\nI have asked you this 21 times before.\n\nThat is the whole of the request.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 69,
+          "thirst": 39,
+          "energy": 88,
+          "social": 66,
+          "comfort": 84,
+          "spirit": 24
+        },
+        "house": {
+          "larder": 12,
+          "warmth": 90,
+          "repair": 40
+        },
+        "village": {
+          "granary": 276,
+          "fieldYield": 37,
+          "wellWater": 98,
+          "firewood": 160
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }

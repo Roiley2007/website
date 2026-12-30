@@ -2927,3 +2927,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **18:55** _(rest)_ — Slept well enough. The house was warm.
 - **19:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **19:45** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 584
+
+- **04:05** _(prayer)_ — Went to the temple and asked for a plough that holds together. Said it out loud, which was harder than expected.

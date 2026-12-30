@@ -2807,3 +2807,8 @@ Everything the village noticed, in the order it happened.
 - **03:30** — Odile Fenn prayed to know where she came from.
 - **05:35** — Bram Halloway prayed for word from his daughter Wren.
 - **11:40** — Tam Coble prayed for someone to be near.
+
+## Day 584
+
+- **04:05** — Bram Halloway prayed for a plough that holds together.
+- **04:40** — Odile Fenn prayed for books, and someone who can read them.
