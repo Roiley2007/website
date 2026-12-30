@@ -2898,3 +2898,9 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 579
 
 - **08:35** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+
+## Day 580
+
+- **05:55** _(ordinary)_ — Ate at home. The larder is down to 4.
+- **12:00** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **15:35** _(work)_ — A good shift in the field. Back hurts in the ordinary way.

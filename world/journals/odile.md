@@ -3084,3 +3084,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **04:55** _(ordinary)_ — Ate at home. The larder is down to 6.
 - **14:25** _(ordinary)_ — Ate at home. The larder is down to 0.
 - **18:45** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 580
+
+- **08:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **13:50** _(work)_ — Cleared the well and wrote the water level in the ledger.
