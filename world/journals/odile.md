@@ -3103,3 +3103,14 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 582
 
 - **14:25** _(ordinary)_ — Ate at home. The larder is down to 6.
+- **18:00** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **19:00** _(rest)_ — A whole night, unbroken. Rare.
+- **19:15** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **19:40** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 583
+
+- **03:30** _(prayer)_ — Went to the temple and asked to know where I came from. Said it out loud, which was harder than expected.
+- **16:15** _(work)_ — Cleared the well and wrote the water level in the ledger.
+- **17:20** _(rest)_ — A whole night, unbroken. Rare.
+- **19:40** _(rest)_ — A whole night, unbroken. Rare.

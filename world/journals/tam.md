@@ -2688,3 +2688,15 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 581
 
 - **13:45** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.
+
+## Day 582
+
+- **19:45** _(rest)_ — Slept well enough. The house was warm.
+
+## Day 583
+
+- **05:20** _(rest)_ — Slept well enough. The house was warm.
+- **11:05** _(work)_ — Cut and split until my arms went. Good pile.
+- **11:40** _(prayer)_ — Went to the temple and asked for someone to be near. Said it out loud, which was harder than expected.
+- **12:40** _(ordinary)_ — Ate at home. The larder is down to 1.
+- **19:35** _(loneliness)_ — Waited at the square a while. Nobody came by.

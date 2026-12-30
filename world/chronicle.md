@@ -2800,3 +2800,10 @@ Everything the village noticed, in the order it happened.
 
 - **11:55** — The weather turned to cloudy.
 - **13:45** — Tam Coble prayed for a bridge over the ford.
+
+## Day 583
+
+- **00:15** — The weather turned to clear.
+- **03:30** — Odile Fenn prayed to know where she came from.
+- **05:35** — Bram Halloway prayed for word from his daughter Wren.
+- **11:40** — Tam Coble prayed for someone to be near.

@@ -12495,6 +12495,138 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0285",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 167586,
+      "day": 583,
+      "time": "03:30",
+      "realTime": "2026-12-30T16:03:24.588Z",
+      "desire": {
+        "kind": "longing",
+        "id": "origin",
+        "text": "to know who my family were, and what the name Fenn was before it was mine"
+      },
+      "title": "to know where she came from",
+      "selfTitle": "to know where I came from",
+      "text": "Odile Fenn, well-keeper. You know me.\n\nThis is the real one, the one underneath the others: to know who my family were, and what the name Fenn was before it was mine.\n\nFor what it is worth: The inside of the cart. Straw, and a red blanket, and being told not to look out.\n\nI have asked you this 21 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 53,
+          "thirst": 47,
+          "energy": 88,
+          "social": 73,
+          "comfort": 74,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 6,
+          "warmth": 90,
+          "repair": 42
+        },
+        "village": {
+          "granary": 276,
+          "fieldYield": 30,
+          "wellWater": 100,
+          "firewood": 145
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0286",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 167611,
+      "day": 583,
+      "time": "05:35",
+      "realTime": "2026-12-30T16:03:24.593Z",
+      "desire": {
+        "kind": "longing",
+        "id": "wren",
+        "text": "word from my daughter Wren, whether she is alive and whether she is well"
+      },
+      "title": "for word from his daughter Wren",
+      "selfTitle": "for word from my daughter Wren",
+      "text": "Right. Well.\n\nThis is the real one, the one underneath the others: word from my daughter Wren, whether she is alive and whether she is well.\n\nI remembered this on the way here: Neth planting the hedge along the east path, laughing at how crooked it went. It is still crooked.\n\nI have asked you this 21 times before.\n\nThat is all. I have work.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 41,
+          "thirst": 38,
+          "energy": 86,
+          "social": 72,
+          "comfort": 78,
+          "spirit": 14
+        },
+        "house": {
+          "larder": 28,
+          "warmth": 89,
+          "repair": 36
+        },
+        "village": {
+          "granary": 276,
+          "fieldYield": 36,
+          "wellWater": 100,
+          "firewood": 145
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0287",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 167684,
+      "day": 583,
+      "time": "11:40",
+      "realTime": "2026-12-30T16:03:24.607Z",
+      "desire": {
+        "kind": "longing",
+        "id": "company",
+        "text": "somebody my own age, or a dog, or anything that wants to be near me"
+      },
+      "title": "for someone to be near",
+      "selfTitle": "for someone to be near",
+      "text": "Hey. Hello. Is this how it goes?\n\nThis is the real one, the one underneath the others: somebody my own age, or a dog, or anything that wants to be near me.\n\nI keep thinking about this: Eating at a different house every night for six years. Everyone was kind. Nobody was mine.\n\nI have asked you this 21 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 61,
+          "thirst": 69,
+          "energy": 56,
+          "social": 69,
+          "comfort": 70,
+          "spirit": 17
+        },
+        "house": {
+          "larder": 7,
+          "warmth": 87,
+          "repair": 41
+        },
+        "village": {
+          "granary": 274,
+          "fieldYield": 31,
+          "wellWater": 100,
+          "firewood": 151
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
