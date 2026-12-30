@@ -2812,3 +2812,5 @@ Everything the village noticed, in the order it happened.
 
 - **04:05** — Bram Halloway prayed for a plough that holds together.
 - **04:40** — Odile Fenn prayed for books, and someone who can read them.
+- **19:20** — The weather turned to storm.
+- **21:20** — A storm took shingles off one of the houses in the night.
