@@ -3089,3 +3089,13 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **08:00** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **13:50** _(work)_ — Cleared the well and wrote the water level in the ledger.
+
+## Day 581
+
+- **04:50** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+- **05:10** _(ordinary)_ — Ate at home. The larder is down to 6.
+- **07:35** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
+- **08:20** _(ordinary)_ — Ate at home. The larder is down to 0.
+- **10:45** _(work)_ — Water is a little lower than last week. Noted it.
+- **12:10** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **18:15** _(ordinary)_ — Ate at home. The larder is down to 18.

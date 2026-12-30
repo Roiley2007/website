@@ -2684,3 +2684,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 579
 
 - **10:10** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 581
+
+- **13:45** _(prayer)_ — Went to the temple and asked for a bridge over the ford. Said it out loud, which was harder than expected.

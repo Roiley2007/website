@@ -2795,3 +2795,8 @@ Everything the village noticed, in the order it happened.
 - **06:20** — The weather turned to rain.
 - **18:00** — The weather turned to cloudy.
 - **23:00** — The weather turned to clear.
+
+## Day 581
+
+- **11:55** — The weather turned to cloudy.
+- **13:45** — Tam Coble prayed for a bridge over the ford.
