@@ -2947,3 +2947,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **07:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **20:00** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 589
+
+- **11:40** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
