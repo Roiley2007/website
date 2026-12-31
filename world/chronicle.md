@@ -2822,3 +2822,10 @@ Everything the village noticed, in the order it happened.
 ## Day 586
 
 - **00:50** — A storm took shingles off one of the houses in the night.
+- **07:15** — The weather turned to rain.
+- **17:50** — Bram Halloway prayed for rain on the eastern field.
+- **20:40** — The weather turned to drought.
+
+## Day 587
+
+- **10:35** — The weather turned to clear.

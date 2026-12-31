@@ -3127,3 +3127,11 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 
 - **15:05** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
 - **19:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 586
+
+- **13:30** _(work)_ — Water is a little lower than last week. Noted it.
+
+## Day 587
+
+- **11:55** _(work)_ — Water is a little lower than last week. Noted it.

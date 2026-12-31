@@ -2709,3 +2709,11 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 
 - **08:25** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **11:35** _(prayer)_ — Went to the temple and asked for a proper set of iron tools. Said it out loud, which was harder than expected.
+
+## Day 586
+
+- **08:35** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+
+## Day 587
+
+- **14:45** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.

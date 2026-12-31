@@ -2938,3 +2938,11 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **05:45** _(rest)_ — Slept well enough. The house was warm.
 - **09:20** _(work)_ — Turned the east rows. The soil is behaving.
 - **18:05** _(ordinary)_ — Ate at home. The larder is down to 16.
+
+## Day 586
+
+- **17:50** _(prayer)_ — Went to the temple and asked for rain on the eastern field. Said it out loud, which was harder than expected.
+
+## Day 587
+
+- **07:00** _(loneliness)_ — Waited at the square a while. Nobody came by.
