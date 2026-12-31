@@ -2830,3 +2830,12 @@ Everything the village noticed, in the order it happened.
 
 - **10:35** — The weather turned to clear.
 - **21:20** — The weather turned to rain.
+
+## Day 588
+
+- **03:55** — The weather turned to drought.
+- **23:40** — The weather turned to rain.
+
+## Day 589
+
+- **05:50** — The weather turned to cloudy.

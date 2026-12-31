@@ -3138,3 +3138,17 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **19:05** _(rest)_ — A whole night, unbroken. Rare.
 - **19:25** _(rest)_ — Slept well enough. The house was warm.
 - **20:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 588
+
+- **10:15** _(work)_ — Water is a little lower than last week. Noted it.
+- **17:45** _(rest)_ — A whole night, unbroken. Rare.
+- **17:55** _(rest)_ — A whole night, unbroken. Rare.
+- **18:25** _(rest)_ — Slept well enough. The house was warm.
+- **19:35** _(rest)_ — Slept well enough. The house was warm.
+- **19:50** _(rest)_ — A whole night, unbroken. Rare.
+
+## Day 589
+
+- **02:40** _(rest)_ — Slept well enough. The house was warm.
+- **09:25** _(company)_ — Talked with Bram for a long while. Did not want it to end, which I would not say out loud.
