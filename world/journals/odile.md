@@ -3122,3 +3122,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **10:35** _(work)_ — Cleared the well and wrote the water level in the ledger.
 - **11:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
 - **18:50** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 585
+
+- **15:05** _(work)_ — Patched the roof and the north wall. It will hold for a while. It always holds for a while.
+- **19:35** _(rest)_ — Woke before dawn, listened to the rain, went back under.

@@ -2814,3 +2814,11 @@ Everything the village noticed, in the order it happened.
 - **04:40** — Odile Fenn prayed for books, and someone who can read them.
 - **19:20** — The weather turned to storm.
 - **21:20** — A storm took shingles off one of the houses in the night.
+
+## Day 585
+
+- **11:35** — Tam Coble prayed for a proper set of iron tools.
+
+## Day 586
+
+- **00:50** — A storm took shingles off one of the houses in the night.

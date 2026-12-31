@@ -2936,3 +2936,5 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 585
 
 - **05:45** _(rest)_ — Slept well enough. The house was warm.
+- **09:20** _(work)_ — Turned the east rows. The soil is behaving.
+- **18:05** _(ordinary)_ — Ate at home. The larder is down to 16.
