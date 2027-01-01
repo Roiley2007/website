@@ -2732,3 +2732,4 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 590
 
 - **06:15** _(ordinary)_ — Ate at home. The larder is down to 7.
+- **14:25** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
