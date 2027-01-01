@@ -2852,3 +2852,7 @@ Everything the village noticed, in the order it happened.
 
 - **10:30** — The weather turned to clear.
 - **14:50** — Odile Fenn prayed for a lantern that holds a flame.
+
+## Day 592
+
+- **17:40** — The weather turned to rain.

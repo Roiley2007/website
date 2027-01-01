@@ -3171,3 +3171,15 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 ## Day 592
 
 - **04:10** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **07:05** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+- **13:25** _(work)_ — Water is a little lower than last week. Noted it.
+- **16:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **17:25** _(rest)_ — Slept well enough. The house was warm.
+- **18:05** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 593
+
+- **05:20** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **05:50** _(ordinary)_ — Ate at home. The larder is down to 0.
+- **08:45** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **15:15** _(work)_ — Cleared the well and wrote the water level in the ledger.
