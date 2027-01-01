@@ -2963,3 +2963,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **17:25** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **17:40** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 592
+
+- **04:10** _(rest)_ — A whole night, unbroken. Rare.
