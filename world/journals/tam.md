@@ -2726,3 +2726,9 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 ## Day 589
 
 - **06:55** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **15:25** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.
+- **19:15** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 590
+
+- **06:15** _(ordinary)_ — Ate at home. The larder is down to 7.

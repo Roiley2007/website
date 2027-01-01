@@ -2951,3 +2951,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 589
 
 - **11:40** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+
+## Day 590
+
+- **12:10** _(prayer)_ — Went to the temple and asked to be lifted. Said it out loud, which was harder than expected.

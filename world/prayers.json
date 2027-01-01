@@ -12803,6 +12803,94 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0292",
+      "agentId": "tam",
+      "agentName": "Tam Coble",
+      "tick": 169457,
+      "day": 589,
+      "time": "15:25",
+      "realTime": "2027-01-01T00:21:15.379Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "Hey. Hello. Is this how it goes?\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nI remembered this on the way here: The water-wheel turning for the first time. It ran eight days. Best eight days.\n\nI have asked you this 21 times before.\n\nAnyway. That is the thing I wanted.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 85,
+          "thirst": 84,
+          "energy": 30,
+          "social": 58,
+          "comfort": 88,
+          "spirit": 15
+        },
+        "house": {
+          "larder": 19,
+          "warmth": 84,
+          "repair": 43
+        },
+        "village": {
+          "granary": 300,
+          "fieldYield": 0,
+          "wellWater": 100,
+          "firewood": 200
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
+    },
+    {
+      "id": "p-0293",
+      "agentId": "bram",
+      "agentName": "Bram Halloway",
+      "tick": 169706,
+      "day": 590,
+      "time": "12:10",
+      "realTime": "2027-01-01T00:21:15.415Z",
+      "desire": {
+        "kind": "spirit",
+        "id": "spirit",
+        "text": null
+      },
+      "title": "to be lifted",
+      "selfTitle": "to be lifted",
+      "text": "I said I would not come back here.\n\nSomething in me has gone out. I am asking, without much confidence, for it to be lit again.\n\nI have asked you this 21 times before.\n\nDo what you like with it.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 73,
+          "thirst": 90,
+          "energy": 38,
+          "social": 80,
+          "comfort": 90,
+          "spirit": 15
+        },
+        "house": {
+          "larder": 22,
+          "warmth": 85,
+          "repair": 34
+        },
+        "village": {
+          "granary": 293,
+          "fieldYield": 7,
+          "wellWater": 100,
+          "firewood": 200
+        },
+        "weather": "storm",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
