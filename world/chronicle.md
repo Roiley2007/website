@@ -2846,3 +2846,9 @@ Everything the village noticed, in the order it happened.
 
 - **11:15** — The weather turned to storm.
 - **12:10** — Bram Halloway prayed to be lifted.
+- **16:15** — The weather turned to drought.
+
+## Day 591
+
+- **10:30** — The weather turned to clear.
+- **14:50** — Odile Fenn prayed for a lantern that holds a flame.

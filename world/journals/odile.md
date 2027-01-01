@@ -3161,3 +3161,9 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **07:25** _(ordinary)_ — Ate at home. The larder is down to 18.
 - **10:10** _(company)_ — Tam makes the day shorter. That is the highest thing I can say about a person.
 - **14:15** _(work)_ — Water is a little lower than last week. Noted it.
+- **20:35** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **21:50** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 591
+
+- **14:50** _(prayer)_ — Went to the temple and asked for a lantern that holds a flame. Said it out loud, which was harder than expected.

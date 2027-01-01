@@ -12891,6 +12891,50 @@
       },
       "answer": null,
       "answeredTick": null
+    },
+    {
+      "id": "p-0294",
+      "agentId": "odile",
+      "agentName": "Odile Fenn",
+      "tick": 170026,
+      "day": 591,
+      "time": "14:50",
+      "realTime": "2027-01-01T07:20:24.422Z",
+      "desire": {
+        "kind": "longing",
+        "id": "lantern",
+        "text": "a lantern that holds a flame in wind, so the well can be tended after dark"
+      },
+      "title": "for a lantern that holds a flame",
+      "selfTitle": "for a lantern that holds a flame",
+      "text": "I have brought this to you before, so I will be brief.\n\nWhat I want is a lantern that holds a flame in wind, so the well can be tended after dark. I have wanted it long enough that it has stopped feeling like wanting.\n\nIt sits with me: The inside of the cart. Straw, and a red blanket, and being told not to look out.\n\nI have asked you this 21 times before.\n\nI will write down whether you answer. I write down everything.",
+      "status": "pending",
+      "askedBefore": 21,
+      "context": {
+        "needs": {
+          "hunger": 88,
+          "thirst": 79,
+          "energy": 37,
+          "social": 59,
+          "comfort": 92,
+          "spirit": 18
+        },
+        "house": {
+          "larder": 0,
+          "warmth": 85,
+          "repair": 37
+        },
+        "village": {
+          "granary": 296,
+          "fieldYield": 0,
+          "wellWater": 94,
+          "firewood": 200
+        },
+        "weather": "clear",
+        "season": "summer"
+      },
+      "answer": null,
+      "answeredTick": null
     }
   ]
 }
