@@ -2976,3 +2976,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 - **04:30** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **04:45** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
 - **18:15** _(rest)_ — Woke before dawn, listened to the rain, went back under.
+
+## Day 595
+
+- **06:25** _(prayer)_ — Went to the temple out of habit. Said nothing. Felt marginally better.

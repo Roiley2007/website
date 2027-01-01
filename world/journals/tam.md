@@ -2756,3 +2756,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **12:15** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
 - **14:25** _(ordinary)_ — Ate at home. The larder is down to 19.
 - **19:05** _(company)_ — Bram makes the day shorter. That is the highest thing I can say about a person.
+
+## Day 595
+
+- **08:10** _(work)_ — Cut and split until my arms went. Good pile.
