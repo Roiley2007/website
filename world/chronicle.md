@@ -2856,3 +2856,11 @@ Everything the village noticed, in the order it happened.
 ## Day 592
 
 - **17:40** — The weather turned to rain.
+
+## Day 594
+
+- **19:25** — The weather turned to storm.
+
+## Day 595
+
+- **00:35** — The weather turned to clear.
