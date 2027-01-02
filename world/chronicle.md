@@ -2865,3 +2865,7 @@ Everything the village noticed, in the order it happened.
 
 - **00:35** — The weather turned to clear.
 - **13:10** — The weather turned to drought.
+
+## Day 596
+
+- **08:15** — The weather turned to clear.

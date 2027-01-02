@@ -3190,3 +3190,8 @@ Odile came to Grasshollow at seven years old, in the back of a cart, after whate
 - **18:45** _(rest)_ — Slept well enough. The house was warm.
 - **18:55** _(rest)_ — Woke before dawn, listened to the rain, went back under.
 - **20:20** _(loneliness)_ — Waited at the square a while. Nobody came by.
+
+## Day 596
+
+- **11:30** _(loneliness)_ — Waited at the square a while. Nobody came by.
+- **17:40** _(work)_ — Cleared the well and wrote the water level in the ledger.
