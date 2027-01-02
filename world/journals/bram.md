@@ -2980,3 +2980,7 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 ## Day 595
 
 - **06:25** _(prayer)_ — Went to the temple out of habit. Said nothing. Felt marginally better.
+- **10:20** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
+- **17:40** _(work)_ — Worked the rows. There is very little coming up. Pulled more stones than grain.
+- **18:30** _(unanswered)_ — The thing I asked for at the temple has not come. I am not surprised. I am something, but not surprised.
+- **19:35** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
