@@ -2989,3 +2989,4 @@ Bram has worked the eastern field for forty-one years, as his father did. He mar
 
 - **05:30** _(ordinary)_ — Ate at home. The larder is down to 4.
 - **14:45** _(company)_ — Talked with Odile for a long while. Did not want it to end, which I would not say out loud.
+- **19:35** _(rest)_ — Slept well enough. The house was warm.

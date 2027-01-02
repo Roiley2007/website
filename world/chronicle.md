@@ -2869,3 +2869,7 @@ Everything the village noticed, in the order it happened.
 ## Day 596
 
 - **08:15** — The weather turned to clear.
+
+## Day 597
+
+- **05:55** — The weather turned to storm.

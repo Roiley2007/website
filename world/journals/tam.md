@@ -2767,3 +2767,7 @@ Tam's parents drowned crossing the river when he was four, on a night the ford w
 - **07:45** _(company)_ — Odile makes the day shorter. That is the highest thing I can say about a person.
 - **09:00** _(ordinary)_ — Ate at home. The larder is down to 19.
 - **17:25** _(work)_ — Cut and split until my arms went. Good pile.
+
+## Day 597
+
+- **11:10** _(work)_ — Cut and split until my arms went. Good pile.
